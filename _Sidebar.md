@@ -1,6 +1,6 @@
 ## **WIKI**
 
-*[About Requal]
+*[About Requal](https://github.com/RE-QDA/requal/wiki)
 
 ## **Reqaual How to - Tutorials**
 
