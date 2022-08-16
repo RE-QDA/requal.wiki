@@ -5,7 +5,7 @@
 ## **Requal How to - Tutorials** 
 
 * [Intro](https://github.com/RE-QDA/requal/wiki/Requal-How-to---Tutorials)
-* [How to Instal] 
+* [How to Instal](https://github.com/RE-QDA/requal/wiki/HowtoRequal----Installation)
 * [How to create a new project] 
 * [How to codes:new code, merge, rename] 
 * [How to use codes and create memos] 
