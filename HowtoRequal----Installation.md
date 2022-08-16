@@ -1,4 +1,4 @@
-### Installation
+# Installation
 
 ## Prerequisites
 
@@ -12,7 +12,7 @@ You can install requal from [GitHub](https://github.com/) by following these ste
 2. Install the remotes package by running `install.packages("remotes")` command in R console.
 3. Install the requal package by running `remotes::install_local(file.choose())` and selecting the downloaded release file on your hard-drive.
 
-# Development version
+### Development version
 
 The development version contains the latest features, but might be less stable than a [released version](https://github.com/RE-QDA/requal/releases).
 
