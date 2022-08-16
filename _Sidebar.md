@@ -2,8 +2,9 @@
 
 *[About Requal](https://github.com/RE-QDA/requal/wiki)
 
-## **Requal How to - Tutorials** (https://github.com/RE-QDA/requal/wiki/Requal-How-to---Tutorials)
+## **Requal How to - Tutorials** 
 
+* [Intro] 
 * [How to Instal] 
 * [How to create a new project] 
 * [How to codes:new code, merge, rename] 
