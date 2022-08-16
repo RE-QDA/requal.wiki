@@ -1,8 +1,8 @@
-**WIKI**
+## **WIKI**
 
 *[About Requal]
 
-** Reqaual How to - Tutorials **
+## **Reqaual How to - Tutorials**
 
 * [How to Instal] 
 * [How to create a new project] 
