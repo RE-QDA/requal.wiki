@@ -13,6 +13,8 @@ a brief description of your code
 ## When it’s all set and done:
 When the code is created you will see it on the main screen in your `Codebook`. The `+` icon on the code bar will show the code description.
 
+In case you need to check closer to the process of creating a new project with Requal freeware here's the link for our youtube channel and video HowtoRequal tutorials (link)👍
+
 # Merge codes
 Merging codes can be used if there are two codes that overlap, for example, mother and father, and you want to merge them into a new code parent. 
 
@@ -25,6 +27,7 @@ Merging codes can be used if there are two codes that overlap, for example, moth
 ## When it’s all set and done:
 This creates a single code that contains all segments previously coded with mother and father. So no longer to see two codes marked as mother and father, just one code called parents. 
 
+In case you need to check closer to the process of creating a new project with Requal freeware here's the link for our youtube channel and video HowtoRequal tutorials (link)👍
 # Delete a code
 
 1. To delete codes just click on the circular` - `button on the right side of the Codes tab
@@ -33,6 +36,8 @@ This creates a single code that contains all segments previously coded with moth
 
 ## When it’s all set and done:
 The code will be deleted from your Codebook. When deleting a code, be careful - once a code is deleted, there is no way to recover it.
+
+In case you need to check closer to the process of creating a new project with Requal freeware here's the link for our youtube channel and video HowtoRequal tutorials (link)👍
 
 
 
