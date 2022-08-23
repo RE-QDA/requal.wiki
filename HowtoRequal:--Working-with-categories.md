@@ -6,10 +6,10 @@ The Categories tab on the Codebook card is used to manage categories. A category
 
 You create a category in the same way as a code.
 
-1. Via the `Categories` tab click on the `+` icon and fill in following info: category name, description of the category 
+1. Via the `Categories` tab click on the `+` icon and fill in the following info: category name, description of the category 
 2. If you want to move your code to the category just click the `+` icon next to the category name
-3. Afret clicking on the followinf icon new window called _Drag & drop codes below_ will appear
-4. Move desired codes by dragging it to that box (by holding right side of your mouse or touchpad) 
+3. After clicking on the following icon new window called _Drag & drop codes below_ will appear
+4. Move desired codes by dragging them to that box (by holding the right side of your mouse or touchpad) 
 In the same way, codes can be removed from the category by dragging them out of the box.
 
 
@@ -19,7 +19,10 @@ In the same way, codes can be removed from the category by dragging them out of 
 2. Select the category you want to remove and finish the action with _the remove_ button
 
 ## Small note
-Deleting a category has no effect on the codes assigned to the category - they remain in the codebook.
+Deleting a category does not affect the codes assigned to the category - they remain in the codebook.
+
+In case you need to check closer to the process of creating a new category with Requal freeware here's the link for our youtube channel and video HowtoRequal tutorials (link)👍 
+
 
 
 
