@@ -4,7 +4,7 @@ You can use codes in your texts in the Workdesk card in the menu on the left sid
 
 # How to use Coding with the Requal freeware
 
-1. Select a document to code from the drop down list
+1. Select a document to code from the drop-down list
 2. Your text will load up on the screen and your code list will be available on the right side of the screen
 3. To code a segment of the text select the segment
 4. Now click on the code you want to use in the list 
@@ -39,6 +39,7 @@ The whole instance of the code will be deleted.
 ## Small note
 
 You can access your memos in the list in the memos window. You can edit or delete memos when opening the memo. 
+
 
 
 
