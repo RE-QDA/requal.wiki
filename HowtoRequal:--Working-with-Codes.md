@@ -1,6 +1,6 @@
 
 # Create a new code
-To create a new code you need to click on the _Codebook_ card on the left side of the screen. If you still don’t know where _Codebook_ card is just relax and try to look for this symbol `</>`. Found it? Perfect, so now we can move on and create your new code for data analysis. 
+To create a new code you need to click on the _Codebook_ card on the left side of the screen. If you still don’t know where the _Codebook_ card is just relax and try to look for this symbol `</>`. Found it? Perfect, so now we can move on and create your new code for data analysis. 
 
 1. Click on the _Codebook_ card (marked with this symbol `</>`)
 2. Now you will see two following tabs: a) Categorie,b) Codes
@@ -13,10 +13,10 @@ a brief description of your code
 ## When it’s all set and done:
 When the code is created you will see it on the main screen in your `Codebook`. The `+` icon on the code bar will show the code description.
 
-In case you need to check closer to the process of creating a new project with Requal freeware here's the link for our youtube channel and video HowtoRequal tutorials (link)👍
+In case you need to check closer to the process of creating a new code with Requal freeware here's the link for our youtube channel and video HowtoRequal tutorials (link)👍
 
 # Merge codes
-Merging codes can be used if there are two codes that overlap, for example, mother and father, and you want to merge them into a new code parent. 
+Merging codes can be used if two codes overlap, for example, mother and father, and you want to merge them into a new code parent. 
 
 1. Create a new code called parents
 2. click on the circular arrow button on the right side of the screen
@@ -27,7 +27,8 @@ Merging codes can be used if there are two codes that overlap, for example, moth
 ## When it’s all set and done:
 This creates a single code that contains all segments previously coded with mother and father. So no longer to see two codes marked as mother and father, just one code called parents. 
 
-In case you need to check closer to the process of creating a new project with Requal freeware here's the link for our youtube channel and video HowtoRequal tutorials (link)👍
+In case you need to check closer to the process of merging your codes with Requal freeware here's the link for our youtube channel and video HowtoRequal tutorials (link)👍
+
 # Delete a code
 
 1. To delete codes just click on the circular` - `button on the right side of the Codes tab
@@ -37,7 +38,7 @@ In case you need to check closer to the process of creating a new project with R
 ## When it’s all set and done:
 The code will be deleted from your Codebook. When deleting a code, be careful - once a code is deleted, there is no way to recover it.
 
-In case you need to check closer to the process of creating a new project with Requal freeware here's the link for our youtube channel and video HowtoRequal tutorials (link)👍
+In case you need to check closer to the process of deleting your codes with Requal freeware here's the link for our youtube channel and video HowtoRequal tutorials (link)👍
 
 
 
