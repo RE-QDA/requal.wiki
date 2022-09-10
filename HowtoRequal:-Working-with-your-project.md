@@ -1,5 +1,5 @@
 # How to create a new project 
-1. Click on the icon _Project_ icon in the upper left corner
+1. Click on the _Project_ icon in the upper left corner
 2. Now you can see on the right side of the screen two cards: _Load_ and _Create_
 3. You can create a new project by clicking on the _Create_ card
 4. All you need to do now is just fill following info: project name, project description  
