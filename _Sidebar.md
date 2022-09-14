@@ -14,7 +14,7 @@
 * [Open your project](https://github.com/RE-QDA/requal/wiki/How-to-open-your-project)
 ## Working with your files
 * [Uploading your files](https://github.com/RE-QDA/requal/wiki/How-to-create-and-upload-your-files)
-* [Delete your files](https://github.com/RE-QDA/requal/wiki/How-to-delete-your-files)
+* [Deleting your files](https://github.com/RE-QDA/requal/wiki/How-to-delete-your-files)
 ## Working with Codebook
 * [Codes](https://github.com/RE-QDA/requal/wiki/HowtoRequal:--Working-with-Codes)
 * [Categories](https://github.com/RE-QDA/requal/wiki/HowtoRequal:--Working-with-categories)
