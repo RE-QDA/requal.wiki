@@ -19,8 +19,8 @@
 * [Codes](https://github.com/RE-QDA/requal/wiki/HowtoRequal:--Working-with-Codes)
 * [Categories](https://github.com/RE-QDA/requal/wiki/HowtoRequal:--Working-with-categories)
 * [Memos](https://github.com/RE-QDA/requal/wiki/HowtoRequal:--Working-with-Memos)
-## [Analysis]
-## [Reports]
+## Analysis
+## Reports
 
  
  
