@@ -1,4 +1,3 @@
-# How to open your project
 
 1. Select the file where your project has been saved (the file is located in your Requal folder) 
 2. To load your selected project click on the _Load project_ button.
