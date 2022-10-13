@@ -13,8 +13,8 @@
 * [Create your project](https://github.com/RE-QDA/requal/wiki/HowtoRequal:-Working-with-your-project)
 * [Open your project](https://github.com/RE-QDA/requal/wiki/How-to-open-your-project)
 ## Working with your documents
-* [Uploading your files](https://github.com/RE-QDA/requal/wiki/How-to-create-and-upload-your-files)
-* [Deleting your files](https://github.com/RE-QDA/requal/wiki/How-to-delete-your-files)
+* [Adding your documents](https://github.com/RE-QDA/requal/wiki/How-to-add-and-delete-documents)
+* [Removing your documents](https://github.com/RE-QDA/requal/wiki/How-to-add-and-delete-documents)
 ## Working with your codebook
 * [Codes](https://github.com/RE-QDA/requal/wiki/HowtoRequal:--Working-with-Codes)
 * [Categories](https://github.com/RE-QDA/requal/wiki/HowtoRequal:--Working-with-categories)
