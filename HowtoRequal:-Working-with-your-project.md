@@ -6,5 +6,5 @@
 5. And finally choose the folder for your Requal project on your computer 
 6. Click on the _Create project_ button and you are all set and ready to analyze!
 
-In case you need to check closer to the process of creating a new project with Requal freeware here's the link for our youtube channel and video HowtoRequal tutorials (link)👍 
+In case you need to check closer to the process of creating a new project with ReQual here is the link for our youtube channel and video HowtoRequal tutorials (link)👍 
 
