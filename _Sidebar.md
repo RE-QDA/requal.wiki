@@ -8,7 +8,6 @@
 ## [How to Instal](https://github.com/RE-QDA/requal/wiki/HowtoRequal:-Installation)
 * [For Windows](https://github.com/RE-QDA/requal/wiki/HowtoRequal:-Installation)
 * [For Macbook]
-* [For Linux]
 ## Working with your project
 * [Create your project](https://github.com/RE-QDA/requal/wiki/HowtoRequal:-Working-with-your-project)
 * [Open your project](https://github.com/RE-QDA/requal/wiki/How-to-open-your-project)
