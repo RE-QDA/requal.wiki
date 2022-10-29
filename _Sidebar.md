@@ -1,10 +1,10 @@
-## **WIKI**
+# **Requal WIKI** 
 
 * [About Requal](https://github.com/RE-QDA/requal/wiki)
 
 # **Requal How to - Tutorials** 
 
-## [How to Instal](https://github.com/RE-QDA/requal/wiki/HowtoRequal:-Installation)
+## How to Instal
 * [For Windows](https://github.com/RE-QDA/requal/wiki/HowtoRequal:-Installation)
 * [For Macbook]
 ## Working with your project
