@@ -1,17 +1,18 @@
 If you want to analyze data in ReQual you must first add documents. 
 There are two ways to add a document to your project: 
 * you can create a document by copy and paste method 
-* upload a text file. 
+* upload a text file.
+ 
+## Creating a new document - copy&paste method 
+We recommend the _copy&paste_ method as it bypasses the encoding problem.
+**Note that ReQual can work only with plain text documents (.txt files).** All formatting such as italics, underlined text, distinct fonts, indentation or colors will disappear when adding a document.
 
-We recommend the copy&paste method as it bypasses the encoding problem.
-Note that ReQual can work only with plain text documents (.txt files). All formatting such as italics, underlined text, distinct fonts, indentation or colors will disappear when adding a document.
-
-When creating a new document by copy&paste, click on the circular plus icon on the right side of the screen. 
+When creating a new document by _copy&paste_, click on the circular plus icon `+` on the right side of the screen. 
 ![image3-znacky](https://user-images.githubusercontent.com/54745940/195608089-c1367962-2d47-40f9-9379-95467ceb13cf.png)
 
-Type your document name, its brief description if you’d like and paste the document content into the box “Document content” at the bottom of the dialog window. 
+Type your document name, its brief description if you’d like and paste the document content into the box `“Document content”` at the bottom of the dialog window. 
 
-To check that all the text has been copied correctly, enlarge the box and scroll to the end. If everything is okay, press the "Create Document" button.
+To check that all the text has been copied correctly, enlarge the box and scroll to the end. If everything is okay, press the `"Create Document"` button.
 
 ![image5-znacky](https://user-images.githubusercontent.com/54745940/195608778-1ce7939a-0e9e-4b12-9622-f57698c168b8.png)
 
@@ -19,19 +20,21 @@ Information about the document will appear on the project screen.
 
 ![image8](https://user-images.githubusercontent.com/54745940/195609173-152596ab-db44-4e41-a109-954923f0b2f6.png)
 
-Another way to add a document is to upload a text file. Remember that the file must be in the plain text format. If your original document is in .docx, .odt, or .html format, you must save it as a plain text file, such as mydocument.txt, before uploading it.
+## Creating a new document - by uploading a text file
+
+Another way to add a document is to upload a text file.** Remember that the file must be in the plain text format (.txt).** If your original document is in .docx, .odt, or .html format, you must save it as a plain text file, such as mydocument.txt, before uploading it.
 
 When uploading a text file, tap the circular upload icon on the right side of the screen. 
 
 ![image1-znacky](https://user-images.githubusercontent.com/54745940/195609917-cea25b1e-9376-4d0b-ba64-f5429d34338f.png)
 
-Enter the name and a brief description of the document. If you do not enter a document name, the original file name will be used instead. Select the document you want from the folder where you saved it. If you know the encoding of the file, select it from the list. If you do not know its encoding, leave it as is. To upload the file, push the "Add Document" button.
+Enter the name and a brief description of the document. If you do not enter a document name, the original file name will be used instead. Select the document you want from the folder where you saved it. If you know the encoding of the file, select it from the list. If you do not know its encoding, leave it as is. To upload the file, push the `"Add Document"` button.
 
 Information about the document will appear on the project screen.
 
 ![image2](https://user-images.githubusercontent.com/54745940/195610428-14e08214-2a5d-433b-bc07-85add536cc37.png)
 
-If you want to check that your newly added documents have been correctly created, go to the Workdesk card and select them from the list.
+If you want to check that your newly added documents have been correctly created, go to the `Workdesk card` and select them from the list.
 
 ![image6](https://user-images.githubusercontent.com/54745940/195610648-05afd744-5212-4b7c-8b54-853a920df254.png)
 
