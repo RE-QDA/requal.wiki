@@ -4,7 +4,6 @@
 
 # **Requal How to - Tutorials** 
 
-## [Intro](https://github.com/RE-QDA/requal/wiki/Requal-How-to---Tutorials)
 ## [How to Instal](https://github.com/RE-QDA/requal/wiki/HowtoRequal:-Installation)
 * [For Windows](https://github.com/RE-QDA/requal/wiki/HowtoRequal:-Installation)
 * [For Macbook]
