@@ -1,13 +1,28 @@
-Once your texts are coded, you can find coded parts in the Analysis in navigation panel.
-On the middle part of the screen you can see all segments coded. On the right side, you can find three filters. You can filter text segments by code, category of codes or document.
 
-# 1. image
+## After you’re done with coding 
+
+Once your texts are coded, you can find coded parts in the Analysis in `navigation` panel.
+* On the middle part of the screen you can see all segments coded. 
+* On the right side, you can find three filters. You can filter text segments by code, category of codes or document.
+
+![image13](https://user-images.githubusercontent.com/101122661/198826104-0aaf1fdb-ed0b-4ab2-9c00-aaf9ce2cb1dd.png)
+
+## Working with filters
 
 As default all codes, categories and documents are selected, therefore all coded segments are displayed.
-You can select only one item from the filter list by clicking on it, or multiple items by selecting them as a text.
+You can select only one item from the _filter list_ by clicking on it, or multiple items by selecting them as text.
+Requal enviroment offres two filters:
+* `Filter by code`
+* `Filter by category`
+
 If you want to turn off filters for codes or categories, select the empty item from the top of the list. Remember to keep selection of at least one document to and one code or category to see text segments for analysis.
+
 For instance: To display all Education coded segments in the University Strategic Plan, select only university-strategic-plan only code Education and turn off filter Categories (select empty item)
 
-# 2. image
+![image12](https://user-images.githubusercontent.com/101122661/198826102-53a26004-17c4-4eff-b39a-c30ae1d49ae0.png)
 
-You can Download selected segments by clicking the Download button at the bottom of the field with coded segments. Segments will be downloaded in a csv file together with document and code information.
+## Downloading your analysis
+
+You can Download selected segments by clicking the `Download` button at the bottom of the field with coded segments. Segments will be downloaded in a _csv_ file together with document and code information.
+
+![image11](https://user-images.githubusercontent.com/101122661/198826096-a891eda2-da32-480d-ba5b-095a71f5e086.png)
