@@ -3,6 +3,7 @@ There are three cards on the _Report page_:
 *  Instructions
 *  Reproducibility 
 *  Log
+
 The first two mentioned can be used in case multiple coders were involved in coding. _Log_ card contains all information of changes in your project.
 
 For instance, in the _log_ of our project, the last change was the addition of a memo by user babička. You can filter _log_ records by action, user, detail or the time of the change (created_at).
