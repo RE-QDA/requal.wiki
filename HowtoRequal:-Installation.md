@@ -1,37 +1,65 @@
-# Installation
+## How to install ReQual
+To use requal, you need to have the[ R language](https://www.r-project.org/) installed and running on your machine. You will also need a web browser with JavaScript support (i.e. any of the standard issue browsers like Firefox, Chrome, or Safari).
 
-## Prerequisites
+## Windows (via R console)
+**Step one**. Instal R. Go to https://cran.r-project.org/bin/windows/base/ and click on Download R for Windows. Download the file and run it.
 
-To use requal, you need to have the [R language](https://www.r-project.org/) installed and running on your machine. You can download and install R from [here](https://cloud.r-project.org/)). You will also need a web browser with JavaScript support (i.e. any of the standard issue browsers like Firefox, Chrome, or Safari).
+## image 1
 
-## Package
+During installation you can agree with all default options or customise the installation according to your needs. When completed, launch R from the Windows menu. You will see the R console.
 
-You can install requal from [GitHub](https://github.com/) by following these steps (assuming you have R installed on your machine):
+## image 1
 
-1. Download the current release of requal from [Releases](https://github.com/RE-QDA/requal/releases).
-2. Install the remotes package by running `install.packages("remotes")` command in R console.
-3. Install the requal package by running `remotes::install_local(file.choose())` and selecting the downloaded release file on your hard-drive.
+**Step two.** Install ReQual. Go to _https://github.com/RE-QDA/requal/releases_
 
-### Development version
+Click on the newest release (0.5.4) and then scroll down at the bottom of the table, download the compressed package, e.g. requal_0.5.4.tar.gz
 
-The development version contains the latest features, but might be less stable than a [released version](https://github.com/RE-QDA/requal/releases).
+## image 1
 
-You can install the development version of requal from [GitHub](https://github.com/) by running this code in R:
+In the R console, install the remotes package by `running install.packages("remotes")` command.
 
-`install.packages("devtools")`
+## image 1
 
-`devtools::install_github("RE-QDA/requal")`
+If a dialog box appears, click on yes or customise the installation.
+Install the requal package by running `remotes::install_local(file.choose())` and selecting the downloaded release file on your hard-drive.
 
-## Usage
+## image 1
 
-The requal app can be launched from the R console with the following command:
+The installation may take a few minutes as it is necessary to download and install several packages. After the installation, the last line reads: _* DONE (requal)_
 
-`requal::run_app(options = list("launch.browser"))`
+**Step three.** Launch ReQual from the R console with the following command: `requal::run_app(options = list("launch.browser"))`
 
-On the first launch of the app, use the “Create” menu to set up a new project by providing a name and selecting a folder for your project. The app will create an SQLite database file with the .requal extension and start up the project.
+## Windows (via RStudio)
 
-requal is a shiny application that runs in your browser and provides basic functionality for annotating documents in plain text with user-defined codes. The annotated text segments can be filtered and exported. More functions are coming up.
+**Step one.** Instal R. Go to _https://cran.r-project.org/bin/windows/base/_ and click on `Download R for Windows`. Download the file and run it.
 
-# Acknowledgement
+## image 1
 
-The application development has been supported by The Technology Agency of the Czech Republic, project n. TL05000054.
+During installation you can agree with all default options or customise the installation according to your needs. 
+
+**Step two.** Install RStudio. Go to [www.rstudio.com](http://www.rstudio.com/) and download a free desktop version.
+
+## image 1
+
+Once downloaded, install Rstudio and launch it.
+
+**Step three.** Install ReQual. Go to _https://github.com/RE-QDA/requal/releases_
+Click on the newest release (0.5.4) and then scroll down at the bottom of the table, download the compressed package, e.g. requal_0.5.4.tar.gz
+
+## image 1
+
+In the RStudio console, install the remotes package by running `install.packages("remotes") `command.
+Next, install the requal package by running `remotes::install_local(file.choose())` and selecting the downloaded release file on your hard-drive.
+
+
+## image 1
+
+If you are asked to update packages, update All (enter 1). 
+
+## image 1
+
+The installation may take a few minutes as it is necessary to download and install several packages. After the installation, the last line reads: _* DONE (requal)_
+
+**Step four.** Launch ReQual from the RStudio console with the following command: `requal::run_app(options = list("launch.browser"))`
+
+## image 1
