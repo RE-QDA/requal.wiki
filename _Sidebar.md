@@ -5,7 +5,7 @@
 # **Requal How to - Tutorials** 
 
 ## How to Instal
-* [For Windows](https://github.com/RE-QDA/requal/wiki/HowtoRequal:-Installation)
+* [For Windows](https://github.com/RE-QDA/requal/wiki/ReQual-for-Windows)
 * [For Linux](https://github.com/RE-QDA/requal/wiki/ReQual-for-Linux)
 * [For Macbook](https://github.com/RE-QDA/requal/wiki/ReQual-for-Mac-OS)
 ## Working with your project
