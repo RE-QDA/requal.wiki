@@ -7,6 +7,8 @@ To move a code to the category, you first unfold the category by clicking the pl
 
 ![image10](https://user-images.githubusercontent.com/101122661/198824076-d8ee876c-8696-45c1-86cb-a29126e61e10.png)
 
+## Deleting a category
+
 To remove a category, click on the button with the minus symbol `-` on the right side of the `Categories` tab. Select the category you want to remove and finish the action with the `remove` button. _Note, that deleting a category has no effect on the codes assigned to the category - they remain in the codebook._
 
 ![image4](https://user-images.githubusercontent.com/101122661/198824072-de9e55e1-9d4d-405f-bef6-17509a1cbce8.png)
