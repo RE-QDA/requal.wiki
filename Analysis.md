@@ -1,7 +1,7 @@
 
 ## After you’re done with coding 
 
-Once your texts are coded, you can find coded parts in the Analysis in `navigation` panel.
+Once your texts are coded, you can find coded parts in the Analysis in _navigation_ panel.
 * On the middle part of the screen you can see all segments coded. 
 * On the right side, you can find three filters. You can filter text segments by code, category of codes or document.
 
