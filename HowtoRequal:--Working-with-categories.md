@@ -1,27 +1,18 @@
 #  About categories
+The `Categories` tab on the Codebook card is used to manage categories. A category is a group of codes that have something in common. For example, instead of merging the mother and father codes into the parent code, you can make a category called parent containing both codes. You create a category in the same way as a code. On the `Categories` tab, click the plus icon `+` on the right and enter a name and description for the category.
 
-The Categories tab on the Codebook card is used to manage categories. A category is a group of codes that have something in common. For example, instead of merging the mother and father codes into the parent code as we did in the preceding step, you can make a category called parent containing both codes.
+![image5](https://user-images.githubusercontent.com/101122661/198824073-273487f1-d34d-4832-a0d8-c40c50c731c0.png)
 
-# How to create a new category
+To move a code to the category, you first unfold the category by clicking the plus sign `+` next to the category name. _“Drag & drop codes below”_ box will appear. Then move desired codes by dragging it to that box. In the same way, codes can be removed from the category by dragging them out of the box.
 
-You create a category in the same way as a code.
+![image10](https://user-images.githubusercontent.com/101122661/198824076-d8ee876c-8696-45c1-86cb-a29126e61e10.png)
 
-1. Via the `Categories` tab click on the `+` icon and fill in the following info: category name, description of the category 
-2. If you want to move your code to the category just click the `+` icon next to the category name
-3. After clicking on the following icon new window called _Drag & drop codes below_ will appear
-4. Move desired codes by dragging them to that box (by holding the right side of your mouse or touchpad) 
-In the same way, codes can be removed from the category by dragging them out of the box.
+To remove a category, click on the button with the minus symbol `-` on the right side of the `Categories` tab. Select the category you want to remove and finish the action with the `remove` button. _Note, that deleting a category has no effect on the codes assigned to the category - they remain in the codebook._
+
+![image4](https://user-images.githubusercontent.com/101122661/198824072-de9e55e1-9d4d-405f-bef6-17509a1cbce8.png)
 
 
-# How to remove a new category
 
-1. Click on the - button icon on the right side of _the Categories_ tab
-2. Select the category you want to remove and finish the action with _the remove_ button
-
-## Small note
-Deleting a category does not affect the codes assigned to the category - they remain in the codebook.
-
-In case you need to check closer to the process of creating a new category with Requal freeware here's the link for our youtube channel and video HowtoRequal tutorials (link)👍 
 
 
 
