@@ -1,7 +1,7 @@
 ## Creating a new code
 You can create new codes and manage already existing codes on the Codebook card where you get by clicking on `Codebook` the in the menu on the left side of the screen. There are two tabs there:
  * `Codes`
- *`Categories` 
+ * `Categories` 
 
 ![image3](https://user-images.githubusercontent.com/101122661/198824090-03eca8b5-10b6-4b40-8ef1-b7be739a670c.png)
 
