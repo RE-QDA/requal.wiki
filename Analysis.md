@@ -25,15 +25,15 @@ _For instance_: To display all Education coded segments in the University Strate
 
 ## Downloading your analysis
 
-You can Download selected segments by clicking the `Download` button at the bottom of the field with coded segments. Segments will be downloaded in a _csv_ file together with document and code information.
+You can Download selected segments by clicking the `Download` button at the bottom of the field with coded segments. Segments will be downloaded in a _CSV_ file together with document and code information.
 
 ![image11](https://user-images.githubusercontent.com/101122661/198826096-a891eda2-da32-480d-ba5b-095a71f5e086.png)
 
-After downloading the analysis open the CSV file on your computer. This process differs due to the operating system of a used computer. 
+After downloading the analysis open the _CSV_ file on your computer. This process differs due to the operating system of a used computer. 
 
 ![Snímek obrazovky 2022-11-02 v 21 07 40](https://user-images.githubusercontent.com/101122661/199594494-515a9400-bcee-42a0-ae7a-f2f55103a5ce.png)
 
-There are several programs to work with when you want to edit CSV files. The most common software is excel, so for this tutorial, the CSV file is opened in its environment.
+There are several programs to work with when you want to edit _CSV_ files. The most common software is excel, so for this tutorial, the _CSV_ file is opened in its environment.
 
 ![excel](https://user-images.githubusercontent.com/101122661/199594504-4ab3efb1-7cc0-4cb3-bf0f-6fc7f14c5b9b.png) 
 
