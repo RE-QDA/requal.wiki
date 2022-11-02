@@ -37,9 +37,18 @@ There are several programs to work with when you want to edit _CSV_ files. The m
 
 ![excel](https://user-images.githubusercontent.com/101122661/199594504-4ab3efb1-7cc0-4cb3-bf0f-6fc7f14c5b9b.png) 
 
-
-
+However, you can also use other software, such as Google Sheets, LibreOffice or Numbers while using a Mac OS machine. 
 
 ![numbers](https://user-images.githubusercontent.com/101122661/199594518-23037298-45f3-4729-9042-34025f691e6b.png)
 
+## Analysis table - description
+As you can see in _excel_ or _numbers_ the environment analysis table consists of five columns: 
+*  `doc_name`  -  in this column you can look up the name of the analyzed document
+*  `code_name` - this column  shows the names of the codes, you used during the analysis
+*  `segment_text` - the most important column for your analysis, because you can see segments of text you selected for chosen codes or categories
+
+In the last two columns, you can look up the identification of documents and codes. This information is not that important for your analysis. 
+
+*  `doc_id`
+*  `code_id `
 
