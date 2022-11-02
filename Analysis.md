@@ -21,7 +21,7 @@ If you want to turn off filters for codes or categories, select the empty item f
 
 _For instance_: To display all Education coded segments in the University Strategic Plan, select only university-strategic-plan only code Education and turn off filter Categories (select empty item)
 
-![image12](https://user-images.githubusercontent.com/101122661/198826102-53a26004-17c4-4eff-b39a-c30ae1d49ae0.png)
+![filters](https://user-images.githubusercontent.com/101122661/199594520-cd47ebae-e88c-4ba5-ae4b-9cea47ee2f24.png)
 
 ## Downloading your analysis
 
@@ -31,8 +31,15 @@ You can Download selected segments by clicking the `Download` button at the bott
 
 After downloading the analysis open the CSV file on your computer. This process differs due to the operating system of a used computer. 
 
-##image 
+![Snímek obrazovky 2022-11-02 v 21 07 40](https://user-images.githubusercontent.com/101122661/199594494-515a9400-bcee-42a0-ae7a-f2f55103a5ce.png)
 
 There are several programs to work with when you want to edit CSV files. The most common software is excel, so for this tutorial, the CSV file is opened in its environment.
 
-##image 
+![excel](https://user-images.githubusercontent.com/101122661/199594504-4ab3efb1-7cc0-4cb3-bf0f-6fc7f14c5b9b.png) 
+
+
+
+
+![numbers](https://user-images.githubusercontent.com/101122661/199594518-23037298-45f3-4729-9042-34025f691e6b.png)
+
+
