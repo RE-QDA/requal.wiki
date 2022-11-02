@@ -10,14 +10,16 @@ Once your texts are coded, you can find coded parts in the Analysis in _navigati
 ## Working with filters
 
 As default all codes, categories and documents are selected, therefore all coded segments are displayed.
-You can select only one item from the _filter list_ by clicking on it, or multiple items by selecting them as text.
-Requal enviroment offres two filters:
+You can select only one item from the _filter list_ by clicking on it. In case you want to select multiple items hold the 
+`Ctrl` (control) key and click on each item or click and drag over the items you want to select.
+Requal environment offers three filters:
 * `Filter by code`
 * `Filter by category`
+* `Filter by document`
 
 If you want to turn off filters for codes or categories, select the empty item from the top of the list. Remember to keep selection of at least one document to and one code or category to see text segments for analysis.
 
-For instance: To display all Education coded segments in the University Strategic Plan, select only university-strategic-plan only code Education and turn off filter Categories (select empty item)
+_For instance_: To display all Education coded segments in the University Strategic Plan, select only university-strategic-plan only code Education and turn off filter Categories (select empty item)
 
 ![image12](https://user-images.githubusercontent.com/101122661/198826102-53a26004-17c4-4eff-b39a-c30ae1d49ae0.png)
 
