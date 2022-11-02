@@ -9,15 +9,15 @@
 * [For Linux](https://github.com/RE-QDA/requal/wiki/ReQual-for-Linux)
 * [For Macbook](https://github.com/RE-QDA/requal/wiki/ReQual-for-Mac-OS)
 ## Working with your project
-* [Create your project](https://github.com/RE-QDA/requal/wiki/HowtoRequal:-Working-with-your-project)
+* [Create your project](https://github.com/RE-QDA/requal/wiki/Working-with-your-project)
 * [Open your project](https://github.com/RE-QDA/requal/wiki/How-to-open-your-project)
 ## Working with your documents
 * [Adding documents](https://github.com/RE-QDA/requal/wiki/How-to-add-documents)
 * [Removing documents](https://github.com/RE-QDA/requal/wiki/How-to-remove-documents)
 ## Working with your codebook
-* [Codes](https://github.com/RE-QDA/requal/wiki/HowtoRequal:--Working-with-Codes)
-* [Categories](https://github.com/RE-QDA/requal/wiki/HowtoRequal:--Working-with-categories)
-* [Memos](https://github.com/RE-QDA/requal/wiki/HowtoRequal:--Working-with-Memos)
+* [Codes](https://github.com/RE-QDA/requal/wiki/Working-with-Codes)
+* [Categories](https://github.com/RE-QDA/requal/wiki/Working-with-categories)
+* [Memos](https://github.com/RE-QDA/requal/wiki/Working-with-Memos)
 ## Analysis
 * [Basics in Requal environment](https://github.com/RE-QDA/requal/wiki/Analysis)
 ## Reports
