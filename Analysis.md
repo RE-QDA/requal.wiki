@@ -28,3 +28,11 @@ _For instance_: To display all Education coded segments in the University Strate
 You can Download selected segments by clicking the `Download` button at the bottom of the field with coded segments. Segments will be downloaded in a _csv_ file together with document and code information.
 
 ![image11](https://user-images.githubusercontent.com/101122661/198826096-a891eda2-da32-480d-ba5b-095a71f5e086.png)
+
+After downloading the analysis open the CSV file on your computer. This process differs due to the operating system of a used computer. 
+
+##image 
+
+There are several programs to work with when you want to edit CSV files. The most common software is excel, so for this tutorial, the CSV file is opened in its environment.
+
+##image 
