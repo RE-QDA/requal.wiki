@@ -1,5 +1,6 @@
 ## How to install ReQual
-To use requal, you need to have the[ R language](https://www.r-project.org/) installed and running on your machine. You will also need a web browser with JavaScript support (i.e. any of the standard issue browsers like Firefox, Chrome, or Safari).
+To use ReQual, you need to have the[ R language](https://www.r-project.org/) installed and running on your machine. You will also need a web browser with JavaScript support (i.e. any of the standard browsers like Firefox, Chrome, or Safari).
+ReQual can be installed in two ways - via the R console or RStudio. For inexperienced users, we recommend using RStudio.
 
 ## Windows (via R console)
 **Step one**. Instal R. Go to https://cran.r-project.org/bin/windows/base/ and click on Download R for Windows. Download the file and run it.
@@ -16,7 +17,7 @@ Click on the newest release (0.5.4) and then scroll down at the bottom of the ta
 
 ![image1](https://user-images.githubusercontent.com/101122661/198823966-ffe35417-2b91-44e8-8781-0142367a620c.png)
 
-In the R console, install the remotes package by `running install.packages("remotes")` command.
+In the R console, install the remotes package by typing the command `install.packages("remotes")` and hit Enter on your keyboard.
 
 ![image10](https://user-images.githubusercontent.com/101122661/198824000-f182cb9b-dcbb-4bce-8317-cd29ad6ade56.png)
 
