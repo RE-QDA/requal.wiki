@@ -1,16 +1,14 @@
-If you want to analyze data in ReQual you must first add documents. 
-There are two ways to add a document to your project: 
-* you can create a document by copy and paste method 
-* upload a text file.
+If you want to analyse data in ReQual you must first add documents. There are two ways to add a document to your project:
+* You can create a document by copy and paste method
+* Upload a text file.
  
 ## Creating a new document - copy&paste method 
-We recommend the _copy&paste_ method as it bypasses the encoding problem.
-**Note that ReQual can work only with plain text documents (.txt files).** All formatting such as italics, underlined text, distinct fonts, indentation or colors will disappear when adding a document.
+We recommend the copy & paste method as it bypasses the [character encoding](https://en.wikipedia.org/wiki/Character_encoding) problem. **Note that ReQual can work only with plain text documents (.txt files).** All formatting such as italics, underlined text, distinct fonts, indentation or colours will disappear when adding a document.
 
-When creating a new document by _copy&paste_, click on the circular plus icon `+` on the right side of the screen. 
+When creating a new document by copy & paste, click on the circular plus icon `+` on the right side of the screen. 
 ![image3-znacky](https://user-images.githubusercontent.com/54745940/195608089-c1367962-2d47-40f9-9379-95467ceb13cf.png)
 
-Type your document name, its brief description if you’d like and paste the document content into the box `“Document content”` at the bottom of the dialog window. 
+Type your document name and its brief description if you’d like. Open the document you want to add, copy the contents and then paste it  into the box `“Document content”` at the bottom of the dialog window. 
 
 To check that all the text has been copied correctly, enlarge the box and scroll to the end. If everything is okay, press the `"Create Document"` button.
 
