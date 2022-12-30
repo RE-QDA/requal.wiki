@@ -20,7 +20,7 @@
 * [Categories](https://github.com/RE-QDA/requal/wiki/Working-with-categories)
 * [Memos](https://github.com/RE-QDA/requal/wiki/Working-with-Memos)
 ## Analysis
-* [Basics in Requal environment](https://github.com/RE-QDA/requal/wiki/Analysis)
+* [Exporting coded segments](https://github.com/RE-QDA/requal/wiki/Analysis)
 ## Reports
 * [Log](https://github.com/RE-QDA/requal/wiki/Log-Card)
 
