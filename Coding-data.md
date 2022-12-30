@@ -18,7 +18,7 @@ Segments may overlap. Code colours will be mixed. You can also extend a coded se
 Click on the coded segment and hit on the `Remove code` button.
 
 ### Text marked with several codes
-Click on the coded segment. A dialog box will appear. Choose the code to be removed. Confirm by hitting the `Remove selected` button.
+Click on the coded segment. A dialog box appears. Select the code to be removed. Confirm by hitting the `Remove Selected` button.
 
 ![Screenshot 2022-12-30 at 13-42-13 ReQual](https://user-images.githubusercontent.com/54745940/210071329-d1b431e0-0dc3-4e5b-bdbd-7f5d26268f51.png)
 
