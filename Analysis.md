@@ -17,36 +17,31 @@ As default, all codes, categories and documents are selected, therefore all code
 
 If you want to turn off filters for codes or categories, select the empty item from the top of the list. Remember to keep selection of at least one document and one code or category to see text segments for analysis.
 
-_For instance_: To display all Education coded segments in the University Strategic Plan, select only university-strategic-plan only code Education and turn off filter Categories (select empty item)
-
 ![filters](https://user-images.githubusercontent.com/101122661/199594520-cd47ebae-e88c-4ba5-ae4b-9cea47ee2f24.png)
 
 ## Downloading your analysis
 
-You can Download selected segments by clicking the `Download` button at the bottom of the field with coded segments. Segments will be downloaded in a _CSV_ file together with document and code information.
+You can download selected segments by clicking the `CSV` or `HTML` button at the bottom of the page with the coded segments. Segments will be downloaded in a file together with document and code information. 
 
 ![image11](https://user-images.githubusercontent.com/101122661/198826096-a891eda2-da32-480d-ba5b-095a71f5e086.png)
 
-After downloading the analysis open the _CSV_ file on your computer. This process differs due to the operating system of a used computer. 
+If you download an HTML file, it will be named report.html and you can open it in any web browser. This is an example of it:
 
-![Snímek obrazovky 2022-11-02 v 21 07 40](https://user-images.githubusercontent.com/101122661/199594494-515a9400-bcee-42a0-ae7a-f2f55103a5ce.png)
+![Screenshot 2022-12-30 at 11-17-28 reQual report](https://user-images.githubusercontent.com/54745940/210059682-cd5957f7-cae5-4c1d-919d-98cf71e06f7b.png)
 
-There are several programs to work with when you want to edit _CSV_ files. The most common software is excel, so for this tutorial, the _CSV_ file is opened in its environment.
+If you download a CSV file, the name of the file will indicate the date and time of the export, for example requal_export-2022-11-26-160754.csv. There are several programs to work with when you want to explore or edit CSV files. The most common software is MSExcel, so for this tutorial, the CSV file is opened in this environment.
 
 ![excel](https://user-images.githubusercontent.com/101122661/199594504-4ab3efb1-7cc0-4cb3-bf0f-6fc7f14c5b9b.png) 
 
-However, you can also use other software, such as Google Sheets, LibreOffice or Numbers while using a Mac OS machine. 
-
-![numbers](https://user-images.githubusercontent.com/101122661/199594518-23037298-45f3-4729-9042-34025f691e6b.png)
+However, you can also use other software, such as Google Sheets, LibreOffice or Numbers. 
 
 ## Analysis table - description
-As you can see in _excel_ or _numbers_ the environment analysis table consists of five columns: 
-*  `doc_name`  -  in this column you can look up the name of the analyzed document
-*  `code_name` - this column  shows the names of the codes, you used during the analysis
-*  `segment_text` - the most important column for your analysis, because you can see segments of text you selected for chosen codes or categories
+As you can see the exported table consists of five columns:
+*  doc_name - in this column you can look up the name of the analysed document
+*  code_name - this column shows the names of the codes you used during the analysis
+*  segment_text - the most important column for your analysis, because you can see the segments you selected for chosen codes or categories
 
-In the last two columns, you can look up the identification of documents and codes. This information is not that important for your analysis. 
-
+In the last two columns, you can look up the identification of documents and codes. This information is not that important for your analysis 
 *  `doc_id`
 *  `code_id `
 
