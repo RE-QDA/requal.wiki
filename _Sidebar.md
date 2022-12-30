@@ -16,6 +16,7 @@
 * [Removing documents](https://github.com/RE-QDA/requal/wiki/How-to-remove-documents)
 ## Working with your codebook
 * [Codes](https://github.com/RE-QDA/requal/wiki/Working-with-Codes)
+* [Coding data](https://github.com/RE-QDA/requal/wiki/Coding-data) 
 * [Categories](https://github.com/RE-QDA/requal/wiki/Working-with-categories)
 * [Memos](https://github.com/RE-QDA/requal/wiki/Working-with-Memos)
 ## Analysis
