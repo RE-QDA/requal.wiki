@@ -1,23 +1,21 @@
 
-## After you’re done with coding 
+## After you are done with coding 
 
-Once your texts are coded, you can find coded parts in the Analysis in _navigation_ panel.
-* On the middle part of the screen you can see all segments coded. 
-* On the right side, you can find three filters. You can filter text segments by code, category of codes or document.
+Once your data are coded, you can find coded parts in the `Analysis` screen.
+* On the middle part of the screen you can see all segments coded.
+* On the right side, you can find three filters. You can filter text segments by code, category of codes, or by document.
 
 ![image13](https://user-images.githubusercontent.com/101122661/198826104-0aaf1fdb-ed0b-4ab2-9c00-aaf9ce2cb1dd.png)
 
 ## Working with filters
 
-As default all codes, categories and documents are selected, therefore all coded segments are displayed.
-You can select only one item from the _filter list_ by clicking on it. In case you want to select multiple items hold the 
-`Ctrl` (control) key and click on each item or click and drag over the items you want to select.
-Requal environment offers three filters:
-* `Filter by code`
-* `Filter by category`
-* `Filter by document`
+As default, all codes, categories and documents are selected, therefore all coded segments are displayed. You can select only one item from the filter list by clicking on it. In case you want to select multiple items hold the `Ctrl` (control) key and click on each item or click and drag over the items you want to select. ReQual offers three filters:
 
-If you want to turn off filters for codes or categories, select the empty item from the top of the list. Remember to keep selection of at least one document to and one code or category to see text segments for analysis.
+* Filter by code
+* Filter by category
+* Filter by document
+
+If you want to turn off filters for codes or categories, select the empty item from the top of the list. Remember to keep selection of at least one document and one code or category to see text segments for analysis.
 
 _For instance_: To display all Education coded segments in the University Strategic Plan, select only university-strategic-plan only code Education and turn off filter Categories (select empty item)
 
