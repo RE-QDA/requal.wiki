@@ -22,7 +22,7 @@ In the Merge codes dialogue window, select the code that you want to merge from 
 
 ![image7](https://user-images.githubusercontent.com/101122661/198824092-e6cbcd9b-0d3a-443c-be25-59867449967a.png)
 
-Repeat the same steps to merge the second code. This creates a single code that contains all segments previously coded with mother and father. After merging, you cannot view the original codes or return to them individually. To keep the original codes next to the new common code, create a category instead of merging the codes.iginal codes alongside the new common code, create a category instead of merging codes.
+Repeat the same steps to merge the second code. This creates a single code that contains all segments previously coded with mother and father. After merging, you cannot view the original codes or return to them individually. To keep the original codes next to the new common code, create a category instead of merging the codes.
 
 ![image8](https://user-images.githubusercontent.com/101122661/198824093-b7518a73-5d4f-4a52-92ef-6e384add487c.png)
 
