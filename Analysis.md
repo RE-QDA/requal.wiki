@@ -23,25 +23,24 @@ If you want to turn off filters for codes or categories, select the empty item f
 
 You can download selected segments by clicking the `CSV` or `HTML` button at the bottom of the page with the coded segments. Segments will be downloaded in a file together with document and code information. 
 
-![image11](https://user-images.githubusercontent.com/101122661/198826096-a891eda2-da32-480d-ba5b-095a71f5e086.png)
+![Screenshot 2022-12-30 at 11-33-12 ReQual](https://user-images.githubusercontent.com/54745940/210060979-ef99f3c3-f74f-443a-a7f4-509f12791bbc.png)
 
 If you download an HTML file, it will be named report.html and you can open it in any web browser. This is an example of it:
 
-![Screenshot 2022-12-30 at 11-17-28 reQual report](https://user-images.githubusercontent.com/54745940/210059682-cd5957f7-cae5-4c1d-919d-98cf71e06f7b.png)
+![Screenshot 2022-12-30 at 11-17-28 reQual report](https://user-images.githubusercontent.com/54745940/210061062-fc587bf8-e5d1-4b2a-8012-5bdb7ce1c852.png)
 
-If you download a CSV file, the name of the file will indicate the date and time of the export, for example requal_export-2022-11-26-160754.csv. There are several programs to work with when you want to explore or edit CSV files. The most common software is MSExcel, so for this tutorial, the CSV file is opened in this environment.
+If you download a CSV file, the name of the file will indicate the date and time of the export, for example requal_export-2022-11-26-160754.csv. There are several programs to work with when you want to explore or edit CSV files, e.g. MSExcel, Google Sheets, LibreOffice or Numbers.
 
-![excel](https://user-images.githubusercontent.com/101122661/199594504-4ab3efb1-7cc0-4cb3-bf0f-6fc7f14c5b9b.png) 
-
-However, you can also use other software, such as Google Sheets, LibreOffice or Numbers. 
 
 ## Analysis table - description
 As you can see the exported table consists of five columns:
-*  doc_name - in this column you can look up the name of the analysed document
-*  code_name - this column shows the names of the codes you used during the analysis
-*  segment_text - the most important column for your analysis, because you can see the segments you selected for chosen codes or categories
+* doc_name - in this column you can look up the name of the analysed document
+* doc_id - a database identification of the document
+* code_name - this column shows the names of the codes you used during the analysis
+* code_id - a database identification of the code
+* segment_text - the most important column for your analysis, because you can see the segments you selected for chosen codes or categories.
 
-In the last two columns, you can look up the identification of documents and codes. This information is not that important for your analysis 
-*  `doc_id`
-*  `code_id `
+![Snímek obrazovky z 2022-12-30 11-39-48](https://user-images.githubusercontent.com/54745940/210061744-87fb4271-3c62-40da-ac08-444b007f2eed.png)
+
+
 
