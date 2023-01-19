@@ -9,7 +9,7 @@ Once your data are coded, you can find coded parts in the `Analysis` screen.
 
 ## Working with filters
 
-As default, all codes, categories and documents are selected, therefore all coded segments are displayed. You can select only one item from the filter list by clicking on it. In case you want to select multiple items hold the `Ctrl` (control) key and click on each item or click and drag over the items you want to select. ReQual offers three filters:
+As default, all codes, categories and documents are selected, therefore all coded segments are displayed. You can select only one item from the filter list by clicking on it. In case you want to select multiple items hold the `Ctrl` (control) key and click on each item or click and drag over the items you want to select. reQual offers three filters:
 
 * Filter by code
 * Filter by category
