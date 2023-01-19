@@ -1,6 +1,6 @@
-## How to install ReQual
-To use ReQual, you need to have the[ R language](https://www.r-project.org/) installed and running on your machine. You will also need a web browser with JavaScript support (i.e. any of the standard browsers like Firefox, Chrome, or Safari).
-ReQual can be installed in two ways - via the R console or RStudio. For inexperienced users, we recommend using RStudio.
+## How to install reQual
+To use reQual, you need to have the[ R language](https://www.r-project.org/) installed and running on your machine. You will also need a web browser with JavaScript support (i.e. any of the standard browsers like Firefox, Chrome, or Safari).
+reQual can be installed in two ways - via the R console or RStudio. For inexperienced users, we recommend using RStudio.
 
 ## Windows (via RStudio)
 
@@ -16,7 +16,7 @@ During installation you can agree with all default options or customise the inst
 
 Once downloaded, install Rstudio and launch it.
 
-**Step three.** Install ReQual. Go to _https://github.com/RE-QDA/requal/releases_
+**Step three.** Install reQual. Go to _https://github.com/RE-QDA/requal/releases_
 Click on the newest release (0.5.4) and then scroll down at the bottom of the table, and download the compressed package, e.g. requal_0.5.4.tar.gz
 
 ![image1](https://user-images.githubusercontent.com/101122661/198823966-ffe35417-2b91-44e8-8781-0142367a620c.png)
@@ -32,7 +32,7 @@ If you are asked to update packages, update All (enter 1).
 
 The installation may take a few minutes as it is necessary to download and install several packages. After the installation, the last line reads: _* DONE (requal)_
 
-**Step four.** Launch ReQual from the RStudio console with the following command: `requal::run_app(options = list("launch.browser"))`
+**Step four.** Launch reQual from the RStudio console with the following command: `requal::run_app(options = list("launch.browser"))`
 
 ![image4](https://user-images.githubusercontent.com/101122661/198823989-45049fcd-1475-4581-85f8-ff1f707db457.png)
 
@@ -45,7 +45,7 @@ During installation you can agree with all default options or customise the inst
 
 ![image9](https://user-images.githubusercontent.com/101122661/198823999-a357ee0b-81a8-4a59-9126-1933e9acfd84.png)
 
-**Step two.** Install ReQual. Go to _https://github.com/RE-QDA/requal/releases_
+**Step two.** Install reQual. Go to _https://github.com/RE-QDA/requal/releases_
 
 Click on the newest release (0.5.4) and then scroll down at the bottom of the table, download the compressed package, e.g. requal_0.5.4.tar.gz.
 
@@ -62,6 +62,6 @@ Install the requal package by running `remotes::install_local(file.choose())` an
 
 The installation may take a few minutes as it is necessary to download and install several packages. After the installation, the last line reads: _* DONE (requal)_
 
-**Step three.** Launch ReQual from the R console with the following command: `requal::run_app(options = list("launch.browser"))`
+**Step three.** Launch reQual from the R console with the following command: `requal::run_app(options = list("launch.browser"))`
 
 ![image5](https://user-images.githubusercontent.com/101122661/198823993-79978f5b-7269-4a50-a3d3-846c9df2f3d8.png)
