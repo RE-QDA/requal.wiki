@@ -1,8 +1,8 @@
-# **Requal WIKI** 
+# **reQual WIKI** 
 
-* [About Requal](https://github.com/RE-QDA/requal/wiki)
+* [About reQual](https://github.com/RE-QDA/requal/wiki)
 
-# **Requal How to - Tutorials** 
+# **reQual How to - Tutorials** 
 
 ## How to Instal
 * [For Windows](https://github.com/RE-QDA/requal/wiki/ReQual-for-Windows)
