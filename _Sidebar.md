@@ -22,7 +22,7 @@
 ## Analysis
 * [Exporting coded segments](https://github.com/RE-QDA/requal/wiki/Analysis)
 ## Reports
-* [Log](https://github.com/RE-QDA/requal/wiki/Log-Card)
+* [Log](https://github.com/RE-QDA/requal/wiki/Log-Tab)
 
  
  
