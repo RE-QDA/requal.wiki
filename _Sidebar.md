@@ -24,5 +24,9 @@
 ## Reports
 * [Log](https://github.com/RE-QDA/requal/wiki/Log-Tab)
 
+# **reQual Server Setup** 
+
+* [Server setup](https://github.com/RE-QDA/requal/Server-setup)
+
  
  
