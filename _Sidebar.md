@@ -26,7 +26,7 @@
 
 # **reQual Server Setup** 
 
-* [Server setup](https://github.com/RE-QDA/requal/Server-setup)
+* [Server setup](https://github.com/RE-QDA/requal/wiki/Server-setup)
 
  
  
