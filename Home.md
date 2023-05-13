@@ -1,4 +1,4 @@
-reQual is a program for qualitative data analysis. Its goal is to provide a simple tool to code textual data with reproducibility enhancing modules. reQual is based on R and Shiny. It has been developed by the sociologists at Charles University and Academy of Sciences in Czechia. 
+reQual is a program for qualitative data analysis. Its goal is to provide a simple tool to code textual data with reproducibility enhancing modules. reQual is based on R and Shiny. It has been developed by the sociologists at Charles University and the Czech Academy of Sciences. 
 
 ![](https://user-images.githubusercontent.com/101122661/198824139-56f614af-90e5-46c0-a265-db3d89a54741.png)
 
