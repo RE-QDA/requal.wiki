@@ -1,0 +1,1 @@
+The application development has been supported by The Technology Agency of the Czech Republic, project n. TL05000054.
