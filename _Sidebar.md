@@ -23,9 +23,7 @@
 * [Exporting coded segments](https://github.com/RE-QDA/requal/wiki/Analysis)
 ## Reports
 * [Log](https://github.com/RE-QDA/requal/wiki/Log-Tab)
-
-# **reQual Server Setup** 
-
+## **Server Setup** 
 * [Server setup](https://github.com/RE-QDA/requal/wiki/Server-setup)
 
 # **reQual WIKI (CZ)** 
