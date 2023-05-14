@@ -1,6 +1,7 @@
 # **reQual WIKI** 
 
 * [About reQual](https://github.com/RE-QDA/requal/wiki)
+* [O reQualu](https://github.com/RE-QDA/requal/wiki/O-reQualu)
 
 # **reQual How to - Tutorials** 
 
