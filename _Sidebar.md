@@ -26,9 +26,6 @@
 
 # **reQual WIKI (CZ)** 
  * [O reQualu](https://github.com/RE-QDA/requal/wiki/O-reQualu)
-
-# **reQual How to - Tutorials** 
-
 ## Návod na instalaci
 * [Windows](https://github.com/RE-QDA/requal/wiki/ReQual-for-Windows)
 * [Linux](https://github.com/RE-QDA/requal/wiki/ReQual-for-Linux)
