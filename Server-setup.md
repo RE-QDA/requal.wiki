@@ -19,7 +19,7 @@ To run the reQual as a Shiny application on a server, it's necessary to first pr
 # install.packages("renv")
 renv::install("RE-QDA/requal")
 renv::snapshot(prompt = FALSE)
-renv::isolate(
+renv::isolate()
 ```
 
 - To update `requal`, run the script above.
