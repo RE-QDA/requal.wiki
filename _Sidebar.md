@@ -31,19 +31,19 @@
 * [Linux](https://github.com/RE-QDA/requal/wiki/Instalace-reQualu-v-Linuxu)
 * [MacOS](https://github.com/RE-QDA/requal/wiki/Instalace-reQualu-v-MacOS)
 ## Práce s projektem
-* [Vytvoření projektu](https://github.com/RE-QDA/requal/wiki/Working-with-your-project)
-* [Otevření projektu](https://github.com/RE-QDA/requal/wiki/How-to-open-your-project)
+* [Vytvoření projektu](https://github.com/RE-QDA/requal/wiki/Vytvoreni-projektu)
+* [Otevření projektu](https://github.com/RE-QDA/requal/wiki/Otevreni-projektu)
 ## Práce s dokumenty
-* [Přidání dokumentu](https://github.com/RE-QDA/requal/wiki/How-to-add-documents)
-* [Odstranění dokumentu](https://github.com/RE-QDA/requal/wiki/How-to-remove-documents)
+* [Přidání dokumentu](https://github.com/RE-QDA/requal/wiki/Pridani-dokumentu)
+* [Odstranění dokumentu](https://github.com/RE-QDA/requal/wiki/Odstraneni-dokumentu)
 ## Práce s kódy
-* [Kódy](https://github.com/RE-QDA/requal/wiki/Working-with-Codes)
-* [Kódování dat](https://github.com/RE-QDA/requal/wiki/Coding-data) 
-* [Kategorie](https://github.com/RE-QDA/requal/wiki/Working-with-categories)
-* [Mema](https://github.com/RE-QDA/requal/wiki/Working-with-Memos)
+* [Kódy](https://github.com/RE-QDA/requal/wiki/Prace-s-kody)
+* [Kódování dat](https://github.com/RE-QDA/requal/wiki/Kodovani-dat) 
+* [Kategorie](https://github.com/RE-QDA/requal/wiki/Prace-s-kategoriemi)
+* [Mema](https://github.com/RE-QDA/requal/wiki/Prace-s-memy)
 ## Analýza
-* [Exportování kódovaných segmentů](https://github.com/RE-QDA/requal/wiki/Analysis)
+* [Exportování kódovaných segmentů](https://github.com/RE-QDA/requal/wiki/Analyza)
 ## Reportování
-* [Log](https://github.com/RE-QDA/requal/wiki/Log-Tab)
+* [Log](https://github.com/RE-QDA/requal/wiki/Logovani)
 ## Server 
-* [Nastavení serveru](https://github.com/RE-QDA/requal/wiki/Server-setup) 
+* [Nastavení serveru](https://github.com/RE-QDA/requal/wiki/Nastaveni-serveru) 
