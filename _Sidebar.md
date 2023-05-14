@@ -28,5 +28,6 @@
 
 * [Server setup](https://github.com/RE-QDA/requal/wiki/Server-setup)
 
- 
+# **reQual WIKI (CZ)** 
+ * [O reQualu](https://github.com/RE-QDA/requal/wiki/O-reQualu)
  
