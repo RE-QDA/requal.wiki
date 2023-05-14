@@ -27,9 +27,9 @@
 # **reQual WIKI (CZ)** 
  * [O reQualu](https://github.com/RE-QDA/requal/wiki/O-reQualu)
 ## Návod na instalaci
-* [Windows](https://github.com/RE-QDA/requal/wiki/ReQual-for-Windows)
-* [Linux](https://github.com/RE-QDA/requal/wiki/ReQual-for-Linux)
-* [MacOS](https://github.com/RE-QDA/requal/wiki/ReQual-for-Mac-OS)
+* [Windows](https://github.com/RE-QDA/requal/wiki/Instalace-reQualu-ve-Windows)
+* [Linux](https://github.com/RE-QDA/requal/wiki/Instalace-reQualu-v-Linuxu)
+* [MacOS](https://github.com/RE-QDA/requal/wiki/Instalace-reQualu-v-MacOS)
 ## Práce s projektem
 * [Vytvoření projektu](https://github.com/RE-QDA/requal/wiki/Working-with-your-project)
 * [Otevření projektu](https://github.com/RE-QDA/requal/wiki/How-to-open-your-project)
