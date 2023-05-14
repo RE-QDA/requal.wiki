@@ -6,6 +6,7 @@ To run the reQual as a Shiny application on a server, it's necessary to first pr
 - [RStudio Server](https://support.posit.co/hc/en-us/articles/234653607-Getting-Started-with-Posit-Workbench-RStudio-Server)
 - [Shiny Server](https://posit.co/download/shiny-server/)
 - [PostgreSQL](https://www.postgresql.org/docs/current/tutorial-install.html)
+- optional: [Pandoc](https://pandoc.org/installing.html) (installation of Pandoc will enable exports in `html` format)
 
 ## reQual Shiny Application Setup
 
