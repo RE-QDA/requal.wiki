@@ -1,0 +1,1 @@
+Instalace v počítači se systémem Mac OS probíhá podobně jako v systému [Windows](https://github.com/RE-QDA/requal/wiki/Instalace-reQualu-ve-Windows). Jediný rozdíl je v tom, že si stáhnete R a RStudio pro MacOS. Upozorňujeme, že pro spuštění reQual je nutné použít RStudio, pokud vaše dokumenty (data) obsahují jiné znaky než latinku, např. ě, š, č, ç.
