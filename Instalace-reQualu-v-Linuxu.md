@@ -1,1 +1,1 @@
-Instalace v počítači se systémem Linux probíhá podobně jako v systému Windows. Jediný rozdíl je v tom, že si stáhnete R nebo RStudio pro svůj operační systém Linux, např. Ubuntu nebo Fedora.
+Instalace v počítači se systémem Linux probíhá podobně jako v systému [Windows](https://github.com/RE-QDA/requal/wiki/Instalace-reQualu-ve-Windows). Jediný rozdíl je v tom, že si stáhnete R nebo RStudio pro svůj operační systém Linux, např. Ubuntu nebo Fedora.
