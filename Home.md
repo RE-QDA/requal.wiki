@@ -6,7 +6,7 @@ This software is a product of collaborative efforts between sociologists at Char
 
 Our aim with this wiki is to provide a comprehensive guide on how to navigate and use reQual effectively. You will learn how to create and manage codes and categories, providing structure to your data analysis. We will also guide you on managing documents within the reQual environment. reQual operates in two modes: offline "local" mode and online "server" mode. The latter provides collaborative team environment. The wiki includes advanced instructions for system administrators on how to setup your own server installation of reQual and run it in server mode.
 
-There are two ways to work with reQual - using **desktop** applications and **web** applications. For individual users we recommend installing the desktop application, for teams or classes the web (server) application is more suitable. The versions do not differ from each other except that only the web application contains modules to enhance the reproducibility of the coding. On the other hand, to use the web application you need a server on which to install [Server setup](https://github.com/RE-QDA/requal/wiki/Server-setup)
+There are two ways to work with reQual - using **desktop** application or **web** application. For individual users we recommend installing the desktop application, for teams or classes the web (server) application is more suitable. The versions do not differ from each other except that only the web application contains modules to enhance the reproducibility of the coding. On the other hand, to use the web application you need a server on which to install [Server setup](https://github.com/RE-QDA/requal/wiki/Server-setup)
 
 
 
