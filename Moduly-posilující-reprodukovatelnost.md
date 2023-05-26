@@ -25,16 +25,26 @@ Shoda v segmentech bude 1.00 podle výpočtu 1/(1+2-1) = 0.50
 Z příkladů vidíme, že každé kritérium je citlivé na jiné vlastnosti kódování. Zatímco počet společných znaků je spíše mechanická míra shody, společné segmenty více odrážejí významovou složku čtení dat.
 
 ### Total overlap [character]
-Spočítá celkovou shodu kódování ve znacích ve všech dokumentech pro vybrané kodéry. Shoda je vážená, aby zohledňovala ???
+Spočítá celkovou shodu kódování ve znacích ve všech dokumentech pro vybrané kodéry. Shoda je vážená, aby zohledňovala ??? Tato tabulka poskytuje přehled o celkové shodě kodérů v projektu.
 
 ### Overlap by code [character]
-Spočítá shodu kodování ve znacích ve všech dokumentech pro jednotlivé kódy a pro vybrané kodéry. Shoda je vážená, aby zohledňovala ???
+Spočítá shodu kodování ve znacích ve všech dokumentech pro jednotlivé kódy a pro vybrané kodéry. Shoda je vážená, aby zohledňovala ??? Tato tabulka poskytuje přehled o tom jestli se liší shody v jednotlivých kódech. Umožňuje identifikovat problematické kódy.
 
 ### Overlap by coder [character]
-Zobrazí heatmapu, ve které jsou porovnány dvojice kodérů na základě jejich shody ve znacích ve všech dokumentech a všech kódech. Čím je barva světlejší, tím je shoda vyšší.
+Zobrazí heatmapu, ve které jsou porovnány dvojice kodérů na základě jejich shody ve znacích ve všech dokumentech a všech kódech. Čím je barva světlejší, tím je shoda vyšší. Tato tabulka umožňuje identifikaci dvojic kodérů, kteří jsou celkově "sladěni", a těch, kteří se naopak shodují nejméně. 
 
 ### Overlap by coder and code [character] 
-Zobrazí heatmapu pro každý kód zvlášť, ve kterých jsou porovnány dvojice kodérů na základě jejich shody ve znacích ve všech dokumentech. Čím je barva světlejší, tím je shoda vyšší.
+Zobrazí heatmapu pro každý kód zvlášť, ve které jsou porovnány dvojice kodérů na základě jejich shody ve znacích ve všech dokumentech. Čím je barva světlejší, tím je shoda vyšší. Tato tabulka umožňuje zjistit, jestli jsou shody dvojic kodérů podobné ve všech kódech nebo jestli se shoda pro různé kódy liší a jak.
+
+### Overlap by user attribute and code [character] 
+Zobrazí heatmapu pro zvolený atribut uživatelů (kodérů), ve které jsou porovnány jednotlivé skupiny kodérů na základě jejich shody ve znacích pro jednotlivé kódy ve všech dokumentech. Čím je barva světlejší, tím je shoda vyšší. Tato tabulka může odhalit kódy, které jsou citlivé na některý z atributů kodérů. Na obrázku například vidíme, že pro code 2 se více shodují muži s ženami než muži mezi sebou, což ukazuje, že gender kodérů v tomto kódu nehraje roli. 
+
+![image](https://github.com/RE-QDA/requal/assets/54745940/902e2fd9-b033-4d44-b6ba-18ab475bbcb0)
+
+### Agreement v segmentech
+Stejná sada ukazatelů existuje pro shodu v segmentech. Jejich intepretace je stejná, jen s tím rozdílem, že shody se nepočítají v identicky kódovaných znacích, ale v překrývajících se segmentech.
+
+## Text overlap
 
 
 
