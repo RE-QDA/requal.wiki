@@ -8,7 +8,7 @@ If you click on the plus sign to the right of a user, their permissions will be 
 
 To add a user to the project, click the plus icon. A box will appear and when you click it, you will see a list of all users. If you don't see the users you want listed, these users have not yet been added to reQual in the [user management module](https://github.com/RE-QDA/requal/wiki/User-management-in-admin-mode-(server)). On the other hand, if they are in the list, you can select one or more of them and click the `Add User` button to add them.  
 
-![image](https://github.com/RE-QDA/requal/assets/54745940/ca04ac16-3c30-4bdf-b94d-f17a4c100307)
+![image](https://github.com/RE-QDA/requal/assets/54745940/c41bb0af-a174-4afb-a17e-a6b89bf36825)
 
 When a new user is among the project users, you need to check their permissions and modify them if necessary. Finally, it is important to remember to save the permission change. 
 
