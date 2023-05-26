@@ -1,7 +1,5 @@
 # **reQual WIKI (EN)** 
 * [About reQual](https://github.com/RE-QDA/requal/wiki)
-
-# **reQual How to - Tutorials** 
 ## How to Instal desktop version
 * [For Windows](https://github.com/RE-QDA/requal/wiki/ReQual-for-Windows)
 * [For Linux](https://github.com/RE-QDA/requal/wiki/ReQual-for-Linux)
