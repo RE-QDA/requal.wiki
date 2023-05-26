@@ -11,7 +11,7 @@
 ## Working with your project
 * [Create your project](https://github.com/RE-QDA/requal/wiki/Working-with-your-project)
 * [Open your project](https://github.com/RE-QDA/requal/wiki/How-to-open-your-project)
-* [User-management-in-a-project](https://github.com/RE-QDA/requal/wiki/User-management-in-a-project)
+* [User management in a project](https://github.com/RE-QDA/requal/wiki/User-management-in-a-project)
 ## Working with your documents
 * [Adding documents](https://github.com/RE-QDA/requal/wiki/How-to-add-documents)
 * [Removing documents](https://github.com/RE-QDA/requal/wiki/How-to-remove-documents)
