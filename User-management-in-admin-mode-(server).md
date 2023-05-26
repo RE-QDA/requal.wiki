@@ -1,7 +1,7 @@
-User management is implemented in the admin module. To access it, log in as administrator and click on the gear icon in the bottom left of the screen. This will display the user management where you can see all users. Note that only one user is an administrator, which is a recommended practice.
+User management is implemented in the admin module. To access it, log in as administrator and click on the gear icon in the bottom left of the screen. This will display the user management where you can see all users. 
 ![admin-mode-entry](https://github.com/RE-QDA/requal/assets/54745940/b3ccfddf-e9fd-4125-8bcb-b24b16c075fe)
 
-To add a new user, click on the blue bar labelled `Add a user`. 
+Note that only one user is an administrator, which is a recommended practice. To add a new user, click on the blue bar labelled `Add a user`. 
 ![add-user](https://github.com/RE-QDA/requal/assets/54745940/f6b204e8-6ca2-42af-a43c-2df9676c2636)
 
 
