@@ -2,10 +2,12 @@
 * [About reQual](https://github.com/RE-QDA/requal/wiki)
 
 # **reQual How to - Tutorials** 
-## How to Instal
+## How to Instal desktop version
 * [For Windows](https://github.com/RE-QDA/requal/wiki/ReQual-for-Windows)
 * [For Linux](https://github.com/RE-QDA/requal/wiki/ReQual-for-Linux)
 * [For MacOS](https://github.com/RE-QDA/requal/wiki/ReQual-for-Mac-OS)
+## How to Instal web version
+* [Server setup](https://github.com/RE-QDA/requal/wiki/Server-setup)
 ## Working with your project
 * [Create your project](https://github.com/RE-QDA/requal/wiki/Working-with-your-project)
 * [Open your project](https://github.com/RE-QDA/requal/wiki/How-to-open-your-project)
@@ -21,15 +23,15 @@
 * [Exporting coded segments](https://github.com/RE-QDA/requal/wiki/Analysis)
 ## Reports
 * [Log](https://github.com/RE-QDA/requal/wiki/Log-Tab)
-## Server
-* [Server setup](https://github.com/RE-QDA/requal/wiki/Server-setup)
 
 # **reQual WIKI (CZ)** 
  * [O reQualu](https://github.com/RE-QDA/requal/wiki/O-reQualu)
-## Návod na instalaci
+## Návod na instalaci desktopové verze
 * [Windows](https://github.com/RE-QDA/requal/wiki/Instalace-reQualu-ve-Windows)
 * [Linux](https://github.com/RE-QDA/requal/wiki/Instalace-reQualu-v-Linuxu)
 * [MacOS](https://github.com/RE-QDA/requal/wiki/Instalace-reQualu-v-MacOS)
+## Návod na instalaci webové verze
+* [Nastavení serveru](https://github.com/RE-QDA/requal/wiki/Nastaven%C3%AD-serveru) 
 ## Práce s projektem
 * [Vytvoření projektu](https://github.com/RE-QDA/requal/wiki/Vytvo%C5%99en%C3%AD-projektu)
 * [Otevření projektu](https://github.com/RE-QDA/requal/wiki/Otev%C5%99en%C3%AD-projektu)
@@ -45,5 +47,4 @@
 * [Exportování kódovaných segmentů](https://github.com/RE-QDA/requal/wiki/Export)
 ## Reportování
 * [Log](https://github.com/RE-QDA/requal/wiki/Logov%C3%A1n%C3%AD)
-## Server 
-* [Nastavení serveru](https://github.com/RE-QDA/requal/wiki/Nastaven%C3%AD-serveru) 
+ 
