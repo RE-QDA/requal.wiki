@@ -1,0 +1,20 @@
+To manage users in a project, you must log in as a project administrator. This permission is granted to the user in the [user management module](https://github.com/RE-QDA/requal/wiki/Spr%C3%A1va-u%C5%BEivatel%C5%AF-v-admin-rozhran%C3%AD-(server)).
+
+Open the project you want to manage. On the project page, select the `Manage users` tab. The list of users in the project will be displayed. 
+
+If you click on the plus sign to the right of a user, their permissions will be displayed. 
+
+![image](https://github.com/RE-QDA/requal/assets/54745940/f0a4519c-4fb9-4602-bfde-6d0d7f7f2c62)
+
+To add another user, click on the plus icon. A window will pop up and when you click it, you will see a list of all users. You can select one or more of them and click the Add User button to add them. 
+
+![image](https://github.com/RE-QDA/requal/assets/54745940/ca04ac16-3c30-4bdf-b94d-f17a4c100307)
+
+When a new user is among the project users, you need to check their permissions and modify them if necessary. Finally, it is important to remember to save the permission change. 
+
+In terms of permissions, we can most often encounter three types of users. 
+* _Project Administrator_, who created the project and who has all the permissions. 
+* _Team Member_, who has similar permissions as the administrator, but can only change what he/she put into the project (documents, codes, categories, notes). 
+* _Coder_, typically a student working on a coding task, who can see others' documents, codes, and categories, enter her attributes, tag segments, and create notes.
+
+To remove a user from a project, click the minus icon, select the user you want to remove, and click the Remove User button.
