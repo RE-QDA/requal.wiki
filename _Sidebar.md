@@ -42,7 +42,7 @@
 * [Kategorie](https://github.com/RE-QDA/requal/wiki/Pr%C3%A1ce-s-kategoriemi)
 * [Mema](https://github.com/RE-QDA/requal/wiki/Pr%C3%A1ce-s-pozn%C3%A1mkami)
 ## Analýza
-* [Exportování kódovaných segmentů](https://github.com/RE-QDA/requal/wiki/Analyza)
+* [Exportování kódovaných segmentů](https://github.com/RE-QDA/requal/wiki/Export)
 ## Reportování
 * [Log](https://github.com/RE-QDA/requal/wiki/Logov%C3%A1n%C3%AD)
 ## Server 
