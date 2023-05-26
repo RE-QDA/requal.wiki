@@ -7,7 +7,7 @@
 * [For MacOS](https://github.com/RE-QDA/requal/wiki/ReQual-for-Mac-OS)
 ## How to instal web version
 * [Server setup](https://github.com/RE-QDA/requal/wiki/Server-setup)
-* [User management in admin mode](https://github.com/RE-QDA/requal/wiki/User-management-in-admin-mode-(server)
+* [User management in admin mode](https://github.com/RE-QDA/requal/wiki/User-management-in-admin-mode-(server))
 ## Working with your project
 * [Create your project](https://github.com/RE-QDA/requal/wiki/Working-with-your-project)
 * [Open your project](https://github.com/RE-QDA/requal/wiki/How-to-open-your-project)
