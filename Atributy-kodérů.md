@@ -7,6 +7,6 @@ V koláčových grafech vidíme rozložení atributů v souboru uživatelů proj
 ![image](https://github.com/RE-QDA/requal/assets/54745940/d08d1a3c-6ce1-4886-91af-9c225ad9fc45)
 
 
-Každý uživatel vyplňuje atributy ve svém profilu. Ten si otevře kliknutím na ikonu vedle svého jména vpravo nahoře. Pod seznamem oprávnění je tlačítko Edit, po jehož stisknutí se objeví okno s možností zadání atributů.
+Každý uživatel vyplňuje atributy ve svém profilu. Ten si otevře kliknutím na ikonu vedle svého jména vpravo nahoře. Pod seznamem oprávnění je tlačítko `Edit`, po jehož stisknutí se objeví okno s možností zadání atributů.
 
 ![image](https://github.com/RE-QDA/requal/assets/54745940/93ee01bf-2d01-40bd-9eeb-2c74809dcb8f)
