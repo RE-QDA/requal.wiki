@@ -1,5 +1,6 @@
 # **reQual WIKI (EN)** 
 * [About reQual](https://github.com/RE-QDA/requal/wiki)
+* [Youtube tutorials](https://www.youtube.com/playlist?list=PLnPxF9V0hJaKMJ2iGrpt64M0PjZlqMuKl)
 ## How to instal desktop version
 * [For Windows](https://github.com/RE-QDA/requal/wiki/ReQual-for-Windows)
 * [For Linux](https://github.com/RE-QDA/requal/wiki/ReQual-for-Linux)
@@ -23,7 +24,8 @@
 * [Log](https://github.com/RE-QDA/requal/wiki/Log-Tab)
 
 # **reQual WIKI (CZ)** 
- * [O reQualu](https://github.com/RE-QDA/requal/wiki/O-reQualu)
+* [O reQualu](https://github.com/RE-QDA/requal/wiki/O-reQualu)
+* [Youtube tutoriály](https://www.youtube.com/playlist?list=PLnPxF9V0hJaKMJ2iGrpt64M0PjZlqMuKl)
 ## Návod na instalaci desktopové verze
 * [Windows](https://github.com/RE-QDA/requal/wiki/Instalace-reQualu-ve-Windows)
 * [Linux](https://github.com/RE-QDA/requal/wiki/Instalace-reQualu-v-Linuxu)
