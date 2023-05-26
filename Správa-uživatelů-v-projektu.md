@@ -1,4 +1,4 @@
-Abyste mohli spravovat uživatele, musíte se přihlásit jako správce projektu. Takové oprávnění je uživateli přiděleno v [modulu správy uživatelů](https://github.com/RE-QDA/requal/wiki/User-management-in-admin-mode-(server)).
+Abyste mohli spravovat uživatele, musíte se přihlásit jako správce projektu. Takové oprávnění je uživateli přiděleno v [modulu správy uživatelů](https://github.com/RE-QDA/requal/wiki/Spr%C3%A1va-u%C5%BEivatel%C5%AF-v-admin-rozhran%C3%AD-(server)).
 
 Otevřeme projekt, který chceme spravovat. Na stránce projektu vybereme kartu `Manage users`. Zobrazí se seznam uživatelů v projektu. 
 
