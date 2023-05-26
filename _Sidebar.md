@@ -48,5 +48,6 @@
 ## Analýza
 * [Prohlížení a exportování kódovaných segmentů](https://github.com/RE-QDA/requal/wiki/Export)
 ## Reportování
+* [Moduly posilující reprodukovatelnost](https://github.com/RE-QDA/requal/wiki/Moduly-posiluj%C3%ADc%C3%AD-reprodukovatelnost)
 * [Log](https://github.com/RE-QDA/requal/wiki/Logov%C3%A1n%C3%AD)
  
