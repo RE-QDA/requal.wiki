@@ -10,7 +10,9 @@ Chcete-li do projektu přidat uživatele, klikněte na ikonu plus. Zobrazí se p
   
 ![Snímek obrazovky z 2023-05-26 21-21-23](https://github.com/RE-QDA/requal/assets/54745940/7ab7959f-8bd8-43c2-9fae-095c9b8aa417)
 
-Když je nový uživatel mezi uživateli projektu, musíte zkontrolovat jeho oprávnění a případně je upravit. Na závěr je důležité nezapomenout změnu oprávnění uložit. 
+Když je nový uživatel mezi uživateli projektu, musíte zkontrolovat jeho oprávnění a případně je upravit. Na závěr je důležité nezapomenout změnu oprávnění uložit. Uživatelé mohou svá oprávnění zobrazit kliknutím na ikonu vedle svého jména vpravo nahoře.
+
+![image](https://github.com/RE-QDA/requal/assets/54745940/0e946a11-07be-4234-a804-d01830e594dc) 
 
 Z hlediska oprávnění se můžeme nejčastěji setkat s třemi druhy uživatelů. 
 * _Správkyně projektu_, která projekt vytvořila a která má všechna oprávnění. 
