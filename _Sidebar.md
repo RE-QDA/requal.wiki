@@ -22,6 +22,7 @@
 ## Analysis
 * [Viewing and exporting coded segments](https://github.com/RE-QDA/requal/wiki/Analysis)
 ## Reports
+* [Reproducibility enhancing modules](https://github.com/RE-QDA/requal/wiki/Reproducibility-enhancing-modules)
 * [Log](https://github.com/RE-QDA/requal/wiki/Log-Tab)
 
 # **reQual WIKI (CZ)** 
