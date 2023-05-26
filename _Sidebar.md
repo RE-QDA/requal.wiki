@@ -18,7 +18,7 @@
 * [Categories](https://github.com/RE-QDA/requal/wiki/Working-with-categories)
 * [Memos](https://github.com/RE-QDA/requal/wiki/Working-with-Memos)
 ## Analysis
-* [Exporting coded segments](https://github.com/RE-QDA/requal/wiki/Analysis)
+* [Viewing and exporting coded segments](https://github.com/RE-QDA/requal/wiki/Analysis)
 ## Reports
 * [Log](https://github.com/RE-QDA/requal/wiki/Log-Tab)
 
@@ -42,7 +42,7 @@
 * [Kategorie](https://github.com/RE-QDA/requal/wiki/Pr%C3%A1ce-s-kategoriemi)
 * [Mema](https://github.com/RE-QDA/requal/wiki/Pr%C3%A1ce-s-pozn%C3%A1mkami)
 ## Analýza
-* [Exportování kódovaných segmentů](https://github.com/RE-QDA/requal/wiki/Export)
+* [Prohlížení a exportování kódovaných segmentů](https://github.com/RE-QDA/requal/wiki/Export)
 ## Reportování
 * [Log](https://github.com/RE-QDA/requal/wiki/Logov%C3%A1n%C3%AD)
  
