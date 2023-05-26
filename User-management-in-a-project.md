@@ -10,7 +10,9 @@ To add a user to the project, click the plus icon. A box will appear and when yo
 
 ![image](https://github.com/RE-QDA/requal/assets/54745940/c41bb0af-a174-4afb-a17e-a6b89bf36825)
 
-When a new user is among the project users, you need to check their permissions and modify them if necessary. Finally, it is important to remember to save the permission change. 
+When a new user is among the project users, you need to check their permissions and modify them if necessary. Finally, it is important to remember to save the permission change. Users can view their permissions by clicking on the icon next to their name in the top right.
+
+![image](https://github.com/RE-QDA/requal/assets/54745940/0e946a11-07be-4234-a804-d01830e594dc) 
 
 In terms of permissions, we can most often encounter three types of users. 
 * _Project Administrator_, who created the project and who has all the permissions. 
