@@ -37,6 +37,7 @@
 * [Správa uživatelů v admin rozhraní (server)](https://github.com/RE-QDA/requal/wiki/Spr%C3%A1va-u%C5%BEivatel%C5%AF-v-admin-rozhran%C3%AD-(server))
 ## Práce s projektem
 * [Vytvoření projektu](https://github.com/RE-QDA/requal/wiki/Vytvo%C5%99en%C3%AD-projektu)
+* [Správa uživatelů v projektu](https://github.com/RE-QDA/requal/wiki/Spr%C3%A1va-u%C5%BEivatel%C5%AF-v-projektu)
 * [Otevření projektu](https://github.com/RE-QDA/requal/wiki/Otev%C5%99en%C3%AD-projektu)
 ## Práce s dokumenty
 * [Přidání dokumentu](https://github.com/RE-QDA/requal/wiki/P%C5%99id%C3%A1n%C3%AD-dokumentu)
