@@ -1,10 +1,10 @@
 # **reQual WIKI (EN)** 
 * [About reQual](https://github.com/RE-QDA/requal/wiki)
-## How to Instal desktop version
+## How to instal desktop version
 * [For Windows](https://github.com/RE-QDA/requal/wiki/ReQual-for-Windows)
 * [For Linux](https://github.com/RE-QDA/requal/wiki/ReQual-for-Linux)
 * [For MacOS](https://github.com/RE-QDA/requal/wiki/ReQual-for-Mac-OS)
-## How to Instal web version
+## How to instal web version
 * [Server setup](https://github.com/RE-QDA/requal/wiki/Server-setup)
 ## Working with your project
 * [Create your project](https://github.com/RE-QDA/requal/wiki/Working-with-your-project)
