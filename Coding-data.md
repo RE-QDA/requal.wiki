@@ -8,7 +8,7 @@ To code a segment of the text select the segment and click on the code you want 
  
 ![ezgif com-gif-maker](https://user-images.githubusercontent.com/54745940/210070668-82585188-834f-4e32-98e1-04832f8adcc4.gif)
 
-Segments may overlap. Code colours will be mixed. You can also extend a coded segment by selecting another part of the text and coding it with the same code.
+Segments may overlap. Code colours will be mixed.  
 
 ![Screenshot 2022-12-30 at 13-40-48 ReQual](https://user-images.githubusercontent.com/54745940/210071200-537a190c-bd5f-4006-8ed8-a0bec7fc5c94.png)
 
