@@ -28,7 +28,7 @@ From these examples we can see that each criterion is sensitive to different cod
 Calculates the total coding overlap in characters across all documents for the selected coders. This table provides an overview of the total overlap of coders in the project.
 
 ### Overlap by code [character]
-Calculates the coding agreement in characters across all documents for each code and for the selected coders. The overlap is weighted to account for ??? This table provides an overview of whether the overlap varies by code. It allows the identification of problematic codes.
+Calculates the coding agreement in characters across all documents for each code and for the selected coders. This table provides an overview of whether the overlap varies by code. It allows the identification of problematic codes.
 
 ### Overlap by coder [character]
 Displays a heatmap that compares pairs of coders based on their character agreement across all documents and all codes. The lighter the color, the higher the agreement. This table allows identification of pairs of coders that are " aligned" overall, and those that are least aligned. 
