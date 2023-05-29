@@ -25,7 +25,7 @@ Shoda v segmentech bude 1.00 podle výpočtu 1/(1+2-1) = 0.50
 Z příkladů vidíme, že každé kritérium je citlivé na jiné vlastnosti kódování. Zatímco počet společných znaků je spíše mechanická míra shody, společné segmenty více odrážejí významovou složku čtení dat.
 
 ### Total overlap [character]
-Spočítá celkovou shodu kódování ve znacích ve všech dokumentech pro vybrané kodéry. Shoda je vážená, aby zohledňovala ??? Tato tabulka poskytuje přehled o celkové shodě kodérů v projektu.
+Spočítá celkovou shodu kódování ve znacích ve všech dokumentech pro vybrané kodéry. Tato tabulka poskytuje přehled o celkové shodě kodérů v projektu.
 
 ### Overlap by code [character]
 Spočítá shodu kodování ve znacích ve všech dokumentech pro jednotlivé kódy a pro vybrané kodéry. Shoda je vážená, aby zohledňovala ??? Tato tabulka poskytuje přehled o tom jestli se liší shody v jednotlivých kódech. Umožňuje identifikovat problematické kódy.
