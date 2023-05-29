@@ -4,11 +4,11 @@ Dokumenty můžete kódovat na obrazovce `Workdesk`. Nejprve vyberte z rozevíra
 
 ![Screenshot 2022-12-30 at 13-29-07 ReQual](https://user-images.githubusercontent.com/54745940/210070292-80b81b58-6f7b-4c22-9e54-0d8a50f53e7f.png)
 
-Chcete-li kódovat segment textu, vyberte segment a klikněte na kód, kterým chcete  segment označit.
+Chcete-li kódovat segment textu, vyberte myší segment a klikněte na kód, kterým chcete segment označit.
  
 ![ezgif com-gif-maker](https://user-images.githubusercontent.com/54745940/210070668-82585188-834f-4e32-98e1-04832f8adcc4.gif)
 
-Segmenty se mohou překrývat. Barvy kódu se budou míchat. Zakódovaný segment můžete také rozšířit tak, že vyberete další část textu a zakódujete ji stejným kódem.
+Segmenty se mohou překrývat. Barvy kódu se pak smíchají. 
 
 ![Screenshot 2022-12-30 at 13-40-48 ReQual](https://user-images.githubusercontent.com/54745940/210071200-537a190c-bd5f-4006-8ed8-a0bec7fc5c94.png)
 
