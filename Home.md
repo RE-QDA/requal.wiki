@@ -8,6 +8,10 @@ Our aim with this wiki is to provide a comprehensive guide on how to navigate an
 
 There are two ways to work with reQual - using **desktop** application or **web** application. For individual users we recommend installing the desktop application, for teams or classes the web (server) application is more suitable. The versions do not differ from each other except that only the web application contains modules to enhance the reproducibility of the coding. On the other hand, to use the web application you need a server on which to install [Server setup](https://github.com/RE-QDA/requal/wiki/Server-setup)
 
+We wrote a report summarising and explaining the logic behind requal here (in Czech only):
+[Strategie.pdf](https://github.com/RE-QDA/requal/files/11720716/Strategie.pdf)
+
+
 
 
 
