@@ -5,7 +5,7 @@
 * [For Windows](https://github.com/RE-QDA/requal/wiki/ReQual-for-Windows)
 * [For Linux](https://github.com/RE-QDA/requal/wiki/ReQual-for-Linux)
 * [For MacOS](https://github.com/RE-QDA/requal/wiki/ReQual-for-Mac-OS)
-## How to instal web version
+## How to install web version
 * [Server setup](https://github.com/RE-QDA/requal/wiki/Server-setup)
 * [User management in admin mode](https://github.com/RE-QDA/requal/wiki/User-management-in-admin-mode-(server))
 ## Working with your project
