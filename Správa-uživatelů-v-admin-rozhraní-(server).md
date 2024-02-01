@@ -15,4 +15,4 @@ Pokud jste hotovi, klikněte na tlačítko `Confirm new user` a nový uživatel 
 V tomto modulu můžete také uživatele z reQualu odebrat. Uvědomte si, že pokud odstraníte posledního uživatele, musí mít další nový uživatel vyšší ID než odstraněný, aby se zabránilo existenci dvou uživatelů se stejným ID v databázi. V níže uvedené tabulce můžete změnit nebo obnovit hesla. 
 Kliknutím na tlačítko editovat můžete upravit profil uživatele.
 
-Chcete-li opustit modul správce, najeďte myší na ikonu plus v levém dolním rohu a klikněte na možnost `Go to application` nebo `Logout`. Doporučujeme odhlášení a nové přihlášení a zakládání projektů jako konkrétní uživatel, nikoliv admin.
+Chcete-li opustit modul správce, vypněte okno prohlížeče a přihlašte se znovu. Doporučujeme nové přihlášení a zakládání projektů jako konkrétní uživatel, nikoliv admin.
