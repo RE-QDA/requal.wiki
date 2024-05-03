@@ -14,7 +14,7 @@ If the user will also be a project administrator, that is, will be able to creat
 
 If you are done, click `Confirm user` and a new user will be created.
 
-In this module you can also remove a user from reQual. Be aware that if you remove the last user the next new user must have the user ID higher than the removed one to prevent an existence of two users with the same ID in the database. In the table below, you can change or reset passwords. 
+In this module you can also remove a user from Requal. Be aware that if you remove the last user the next new user must have the user ID higher than the removed one to prevent an existence of two users with the same ID in the database. In the table below, you can change or reset passwords. 
 Clicking on `Edit`, you can edit a user profile.
 
 To leave the admin module, hover your mouse over the plus icon at the bottom left corner and click on `Go to application` or `Logout`. We recommend logging out and logging back in and setting up projects as a specific user, not admin.
