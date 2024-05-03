@@ -1,6 +1,6 @@
 ## How to create a new project 
 
-When starting a new reQual session you land on the `Project` screen. 
+When starting a new Requal session you land on the `Project` screen. 
 
 ![image1](https://user-images.githubusercontent.com/101122661/198827141-62f7eb6b-a720-449d-9c73-42f26903cba1.png)
 
