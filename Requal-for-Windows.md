@@ -66,3 +66,13 @@ The installation may take a few minutes as it is necessary to download and insta
 **Step three.** Launch Requal from the R console with the following command: `requal::run_app(options = list("launch.browser"))`
 
 ![image5](https://user-images.githubusercontent.com/101122661/198823993-79978f5b-7269-4a50-a3d3-846c9df2f3d8.png)
+
+## Troubleshooting
+If the installation via `remotes` does not work, install a development version via `devtools` and than reinstal Requal with `install.packages(file.choose())`.
+
+To install rtools:
+Follow the instructions on https://cran.r-project.org/bin/windows/Rtools/
+
+To install devtool:  
+`install.packages("devtools")`  
+`devtools::install_github("RE-QDA/requal")`
