@@ -22,7 +22,10 @@ Click on the newest release (1.1.2) and then scroll down at the bottom of the ta
 
 ![image1](https://user-images.githubusercontent.com/101122661/198823966-ffe35417-2b91-44e8-8781-0142367a620c.png)
 
-In the RStudio console, install the package by running `install.packages(file.choose())` and selecting the downloaded release file on your hard-drive.
+In the RStudio console, install the remotes package by running `install.packages("remotes") `command.
+Next, install the Requal package by running `remotes::install_local(file.choose())` and selecting the downloaded release file on your hard-drive.
+
+![image6](https://user-images.githubusercontent.com/101122661/198823995-e1e14baa-3192-4b4e-9857-7cea21cf5f53.png)
 
 If you are asked to update packages, update All (enter 1). 
 
@@ -49,7 +52,14 @@ Click on the newest release (1.1.2) and then scroll down at the bottom of the ta
 
 ![image1](https://user-images.githubusercontent.com/101122661/198823966-ffe35417-2b91-44e8-8781-0142367a620c.png)
 
-In the R console, install the Requal package by running install the package by running `install.packages(file.choose())` and selecting the downloaded release file on your hard-drive.
+In the R console, install the remotes package by typing the command `install.packages("remotes")` and hit Enter on your keyboard.
+
+![image10](https://user-images.githubusercontent.com/101122661/198824000-f182cb9b-dcbb-4bce-8317-cd29ad6ade56.png)
+
+If a dialog box appears, click on yes or customise the installation.
+Install the Requal package by running `remotes::install_local(file.choose())` and selecting the downloaded release file on your hard-drive.
+
+![image2](https://user-images.githubusercontent.com/101122661/198823973-7f42c59f-afe8-49f3-8135-325d52061c54.png)
 
 The installation may take a few minutes as it is necessary to download and install several packages. After the installation, the last line reads: _* DONE (requal)_
 
