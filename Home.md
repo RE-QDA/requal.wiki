@@ -2,7 +2,7 @@ Requal is a qualitative data analysis tool designed with simplicity and reproduc
 
 This software is a product of collaborative efforts between sociologists at Charles University and the Czech Academy of Sciences.
 
-![](https://user-images.githubusercontent.com/101122661/198824139-56f614af-90e5-46c0-a265-db3d89a54741.png)
+![image](https://github.com/user-attachments/assets/d7771acf-7d1f-459d-bba0-747a7f2a67ad)
 
 Our aim with this wiki is to provide a comprehensive guide on how to navigate and use Requal effectively. You will learn how to create and manage codes and categories, providing structure to your data analysis. We will also guide you on managing documents within the Requal environment. Requal operates in two modes: offline "local" mode and online "server" mode. The latter provides collaborative team environment. The wiki includes advanced instructions for system administrators on how to setup your own server installation of Requal and run it in server mode.
 
