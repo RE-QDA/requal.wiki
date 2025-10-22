@@ -2,7 +2,7 @@ This option is available only in the server version, where you can work on your 
 
 Open the project you want to manage. On the project page, select the `Manage users` tab. The list of users in the project will be displayed. 
 
-<img width="1049" height="373" alt="image4" src="https://github.com/user-attachments/assets/2d7c43e8-9258-45d6-b4c4-8c9f13d40814" />
+<img width="1049" height="500" alt="image4" src="https://github.com/user-attachments/assets/2d7c43e8-9258-45d6-b4c4-8c9f13d40814" />
 
 
 The icons below `Data`, `Attribute`, `Codebook`, `Annotate`, `Analyze`, `Report` and `Memos` symbolize the users’ permissions:  
@@ -17,7 +17,7 @@ The icons below `Data`, `Attribute`, `Codebook`, `Annotate`, `Analyze`, `Report`
 
 To add a user to the project, click the plus icon. A box will appear and when you click it, you will see a list of all users. If you don't see the users you want listed, these users have not yet been added to reQual in the [user management module](https://github.com/RE-QDA/requal/wiki/User-management-in-admin-mode-(server)). On the other hand, if they are in the list, you can select one or more of them and click the `Add User` button to add them.  
 
-<img width="1049" height="373" alt="image1" src="https://github.com/user-attachments/assets/45f074c1-63c7-4563-a301-d0198109ee0f" />
+<img width="1049" height="500" alt="image1" src="https://github.com/user-attachments/assets/45f074c1-63c7-4563-a301-d0198109ee0f" />
 
 
 When a new user is among the project users, you need to check their permissions and modify them if necessary. To do that click on the lock icon at the top of the displayed page. You can give the user permission or revoke it by ticking/unticking the appropriate boxes. 
