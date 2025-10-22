@@ -7,11 +7,11 @@ Open the project you want to manage. On the project page, select the `Manage use
 
 The icons below `Data`, `Attribute`, `Codebook`, `Annotate`, `Analyze`, `Report` and `Memos` symbolize the users’ permissions:  
 
-<img width="36" height="26" alt="image2" src="https://github.com/user-attachments/assets/9f3c23ac-1d11-488d-886b-6f6afc562c4f" /> This icon means the user can modify their contributions. 
+<img width="36" height="26" alt="image2" src="https://github.com/user-attachments/assets/9f3c23ac-1d11-488d-886b-6f6afc562c4f" />  This icon means the user can modify their contributions. 
 
-<img width="37" height="25" alt="image3" src="https://github.com/user-attachments/assets/06fe0526-7fb1-43f4-9f30-050929d8efe2" /> This icon means the user can modify others’ contributions. 
+<img width="37" height="25" alt="image3" src="https://github.com/user-attachments/assets/06fe0526-7fb1-43f4-9f30-050929d8efe2" />  This icon means the user can modify others’ contributions. 
 
-<img width="38" height="25" alt="image6" src="https://github.com/user-attachments/assets/5f4dd0d4-8326-4362-a1a5-c60387a84eb8" />This icon means the user can view others’ contributions. 
+<img width="38" height="25" alt="image6" src="https://github.com/user-attachments/assets/5f4dd0d4-8326-4362-a1a5-c60387a84eb8" />  This icon means the user can view others’ contributions. 
 
 # Adding users
 
