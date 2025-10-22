@@ -22,7 +22,7 @@ To add a user to the project, click the plus icon. A box will appear and when yo
 
 When a new user is among the project users, you need to check their permissions and modify them if necessary. To do that click on the lock icon at the top of the displayed page. You can give the user permission or revoke it by ticking/unticking the appropriate boxes. 
 
-<img width="1049" height="373" alt="image5" src="https://github.com/user-attachments/assets/dfd01148-9124-4a29-abd3-5f0e8d3962ce" />
+<img width="800" height="450" alt="image5" src="https://github.com/user-attachments/assets/dfd01148-9124-4a29-abd3-5f0e8d3962ce" />
 
 Finally, it is important to remember to save the permission change. The permissions can be viewed by checking the colour of the icon next to the username.
 Black icon means the permission is granted, while the white one means it is not. 
