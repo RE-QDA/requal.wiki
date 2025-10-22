@@ -27,7 +27,7 @@ When a new user is among the project users, you need to check their permissions 
 Finally, it is important to remember to save the permission change. The permissions can be viewed by checking the colour of the icon next to the username.
 Black icon means the permission is granted, while the white one means it is not. 
 
-<img width="1000" height="200" alt="image7" src="https://github.com/user-attachments/assets/d50d2b59-a9d4-4b50-a74c-050d79f5f218" />
+<img width="1000" height="150" alt="image7" src="https://github.com/user-attachments/assets/d50d2b59-a9d4-4b50-a74c-050d79f5f218" />
 
 
 In terms of permissions, we can most often encounter three types of users. 
