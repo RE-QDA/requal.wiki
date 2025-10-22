@@ -1,5 +1,5 @@
 
-## Load already existing project
+## How to load already existing projects
 
 To open an already existing project you need to select the project from the foldable list in the `Load` tab.
 
