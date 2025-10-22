@@ -1,19 +1,14 @@
 
 ## Load already existing project
 
-To open an already existing project you need to select the file where your project has been saved. 
+To open an already existing project you need to select the project from the foldable list in the `Load` tab.
 
-![image1](https://user-images.githubusercontent.com/101122661/198827141-62f7eb6b-a720-449d-9c73-42f26903cba1.png)
+<img width="1049" height="373" alt="image1" src="https://github.com/user-attachments/assets/d1cdc977-51e7-4382-b56f-feddf173ac47" />
 
-![image10](https://user-images.githubusercontent.com/101122661/198827162-dd5278ca-68b2-4a7f-bdbe-3e202bf9ead5.png)
+Then the only thing you need to do is hit the green `Load project` button and you can start working on it!
 
-Choose your project from the list and then click on `Select` or just double click on the file. When back in the `Load` tab, hit the green `Load project` button.
+<img width="1049" height="373" alt="image2" src="https://github.com/user-attachments/assets/ab446461-6f9f-4801-bf6f-106d1cf713b6" />
 
-![image8](https://user-images.githubusercontent.com/101122661/198827156-f2c005e5-e472-483b-bb98-03f0df30a232.png)
-
-Your project is now loaded. You can start working on it! 
-
-![image3](https://user-images.githubusercontent.com/101122661/198827147-01b950df-c92a-41b4-8562-5a42d26f29ec.png)
 
 
 
