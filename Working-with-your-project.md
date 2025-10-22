@@ -14,20 +14,16 @@ To set up a new project select the `Create` tab.
 
 <img width="1049" height="373" alt="image4" src="https://github.com/user-attachments/assets/0d9af8d3-c1f2-49dc-a68d-155be14d9c5f" />
 
-<br>
-<br>
+
 Fill in the project name and  briefly describe your project in the field `Project description`. Then hit the `Create project` button to execute the operation.
-<br>
-<br>
+
 
 <img width="1049" height="373" alt="image1" src="https://github.com/user-attachments/assets/e18d06fd-4860-48bc-8307-3cb8822e948e" />
 
 
-<br>
-<br>
+
 Voilà! There you go. Now you can check your project name and description!
-<br>
-<br>
+
 
 
 
