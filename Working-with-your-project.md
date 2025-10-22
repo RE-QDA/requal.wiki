@@ -2,42 +2,35 @@
 
 When starting a new Requal session you land on the `Project` screen. 
 
-![image1](https://user-images.githubusercontent.com/101122661/198827141-62f7eb6b-a720-449d-9c73-42f26903cba1.png)
+
+<img width="1049" height="373" alt="image2" src="https://github.com/user-attachments/assets/0c6fa1d9-7d71-455f-86ea-00cd326b4862" />
+
 
 On the right side of the screen, a dialogue window with two tabs - `Load` and `Create` - pops up. If the box doesn’t appear automatically, you can open it anytime by clicking on the three dots `⋮`  in the right upper corner of the screen.
 
-![image4](https://user-images.githubusercontent.com/101122661/198827150-aad3803b-f1f1-4a43-adb3-5be2dd75a512.png)
 
 To set up a new project select the `Create` tab. 
 
-![image7](https://user-images.githubusercontent.com/101122661/198827155-b07acf8a-b209-420b-8d4b-b9ccf5b4cf91.png)
 
-Fill in the project name and then hit the `Folder` button to set the place in your computer where you want your project to be saved.
+<img width="1049" height="373" alt="image4" src="https://github.com/user-attachments/assets/0d9af8d3-c1f2-49dc-a68d-155be14d9c5f" />
 
-![image2](https://user-images.githubusercontent.com/101122661/198827144-54486fcd-4cb0-43d0-b6ce-e28308979136.png)
+<br>
+<br>
+Fill in the project name and  briefly describe your project in the field `Project description`. Then hit the `Create project` button to execute the operation.
+<br>
+<br>
 
-Finally, briefly describe your project in the field `Project description`. 
-
-![image6](https://user-images.githubusercontent.com/101122661/198827154-5609e045-1035-4aaa-8306-e14e997e1350.png)
-
-Hit the `Create project` button to execute the operation.
-
-Voilà! There you go. Now you can check your project name and description! 
-
-![image9](https://user-images.githubusercontent.com/101122661/198827159-a229e7b0-29bb-46e6-9ac5-f6551e07c478.png)
+<img width="1049" height="373" alt="image1" src="https://github.com/user-attachments/assets/e18d06fd-4860-48bc-8307-3cb8822e948e" />
 
 
-
-
+<br>
+<br>
+Voilà! There you go. Now you can check your project name and description!
+<br>
+<br>
 
 
 
-
-
-
-
-
-
-
+<img width="1049" height="373" alt="22 10 2025_12 56 49_REC" src="https://github.com/user-attachments/assets/4a9afb7f-0abb-48ab-9b01-251db4b53760" />
 
 
