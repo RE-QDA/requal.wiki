@@ -32,6 +32,4 @@ If you want to check that your newly added documents have been created correctly
 
 <img width="1047" height="450" alt="image2" src="https://github.com/user-attachments/assets/3c435d0c-174f-48db-8d88-4619d898fe6b" />
 
-The document will show.
-
 If some of the characters in your document do not appear correctly, you have the wrong encoding. To fix encoding issues, see our troubleshooting guide on the GitHub wiki (in preparation).
