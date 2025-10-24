@@ -5,7 +5,7 @@ The `Categories` tab on the `Codebook` screen is used to manage categories. A ca
 
 To move a code to the category, you first unfold the category by clicking the plus sign `+` next to the category name. `Drag & drop codes below` box will appear. Then move desired codes by dragging it to that box. In the same way, codes can be removed from the category by dragging them out of the box.
 
-![image3](https://github.com/user-attachments/assets/dd8efcf5-8d40-4a88-ab1f-a49132886b8f)
+> ![image3](https://github.com/user-attachments/assets/dd8efcf5-8d40-4a88-ab1f-a49132886b8f)
 
 ## Deleting categories
 To remove a category, click on the button with the minus icon `-` on the top of the screen. Select the category you want to remove and finish the action with the `Remove` button. Note, that deleting a category has no effect on the codes assigned to the category - they remain in the codebook.
