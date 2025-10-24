@@ -6,8 +6,8 @@ If you want to analyse data in reQual you must first add documents. There are tw
 We recommend the copy & paste method as it bypasses the [character encoding](https://en.wikipedia.org/wiki/Character_encoding) problem. **Note that reQual can work only with plain text documents (.txt files).** All formatting such as italics, underlined text, distinct fonts, indentation or colours will disappear when adding a document.
 
 When creating a new document by copy & paste, click on the circular plus icon `+` on the right side of the screen. 
-<img width="1047" height="500" alt="image3" src="https://github.com/user-attachments/assets/849204ed-1005-4a95-a1de-c43024a2242b" />
 
+<img width="1047" height="450" alt="image3" src="https://github.com/user-attachments/assets/849204ed-1005-4a95-a1de-c43024a2242b" />
 Type your document name and its brief description if you’d like. Open the document you want to add, copy the contents and then paste it  into the box `Document content` at the bottom of the dialog window. To check that all the text has been copied correctly, enlarge the box and scroll to the end. If everything is okay, press the `Create Document` button.
 
 <img width="1047" height="550" alt="image5" src="https://github.com/user-attachments/assets/edae415b-3ae1-46ff-b852-dddab2328aeb" />
@@ -30,7 +30,7 @@ Enter the name and a brief description of the document. If you do not enter a do
 
 If you want to check that your newly added documents have been created correctly, go to the `Annotate` screen and select them from the list.
 
-<img width="1047" height="550" alt="image2" src="https://github.com/user-attachments/assets/3c435d0c-174f-48db-8d88-4619d898fe6b" />
+<img width="1047" height="450" alt="image2" src="https://github.com/user-attachments/assets/3c435d0c-174f-48db-8d88-4619d898fe6b" />
 
 The document will show.
 
