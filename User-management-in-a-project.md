@@ -10,6 +10,7 @@ The icons below `Data`, `Attribute`, `Codebook`, `Annotate`, `Analyze`, `Report`
 
 <img width="37" height="26" alt="image3" src="https://github.com/user-attachments/assets/e9c6515e-e5c8-4e71-b54b-0de873b5c9a2" /> 
 This icon means the user can modify others’ contributions. 
+
 <img width="36" height="26" alt="image2" src="https://github.com/user-attachments/assets/783d3303-8602-44a0-89a2-11db71dc89f8" /> 
 This icon means the user can modify their contributions. 
 
@@ -20,11 +21,11 @@ This icon means the user can view others’ contributions.
 
 To add a user to the project, click the plus icon. A box will appear and when you click it, you will see a list of all users. If you don't see the users you want listed, these users have not yet been added to Requal in the [user management module](https://github.com/RE-QDA/requal/wiki/User-management-in-admin-mode-(server)). On the other hand, if they are in the list, you can select one or more of them and click the Add User button to add them.
 
-<img width="1000" height="600" alt="image1" src="https://github.com/user-attachments/assets/1bc436dd-e14d-4ec5-bb2c-a09b19d0b4f4" />
+<img width="1000" height="400" alt="image1" src="https://github.com/user-attachments/assets/1bc436dd-e14d-4ec5-bb2c-a09b19d0b4f4" />
 
 When a new user is among the project users, you need to check their permissions and modify them if necessary. To do that click on the lock icon at the top of the displayed page. You can give the user permission or revoke it by ticking/unticking the appropriate boxes. 
 
-<img width="1000" height="600" alt="image5" src="https://github.com/user-attachments/assets/3b33d40d-4d89-4cb1-ac18-6aa1eaa4db0c" />
+<img width="1000" height="400" alt="image5" src="https://github.com/user-attachments/assets/3b33d40d-4d89-4cb1-ac18-6aa1eaa4db0c" />
 
 Finally, it is important to remember to save the permission change. The permissions can be viewed by checking the colour of the icon next to the username.
 Black icon means the permission is granted, while the white one means it is not. 
