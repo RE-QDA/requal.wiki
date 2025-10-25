@@ -25,12 +25,12 @@ To add a user to the project, click the plus icon. A box will appear and when yo
 
 When a new user is among the project users, you need to check their permissions and modify them if necessary. To do that click on the lock icon at the top of the displayed page. You can give the user permission or revoke it by ticking/unticking the appropriate boxes. 
 
-<img width="1000" height="400" alt="image5" src="https://github.com/user-attachments/assets/3b33d40d-4d89-4cb1-ac18-6aa1eaa4db0c" />
+<img width="1000" height="600" alt="image5" src="https://github.com/user-attachments/assets/3b33d40d-4d89-4cb1-ac18-6aa1eaa4db0c" />
 
 Finally, it is important to remember to save the permission change. The permissions can be viewed by checking the colour of the icon next to the username.
 Black icon means the permission is granted, while the white one means it is not. 
 
-<img width="1000" height="135" alt="image7" src="https://github.com/user-attachments/assets/a08574e1-8900-4b28-85e9-7cd12ff2d082" />
+<img width="1000" height="300" alt="image7" src="https://github.com/user-attachments/assets/a08574e1-8900-4b28-85e9-7cd12ff2d082" />
 
 To remove a user from a project, click the minus icon, select the user you want to remove, and click the `Remove User` button.
 
