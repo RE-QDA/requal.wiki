@@ -45,6 +45,6 @@ As you can see the exported table consists of five columns:
 
 <img width="1000" height="400" alt="image3" src="https://github.com/user-attachments/assets/17fa032d-2e7e-4638-adda-b3ce6f970631" />
 
-Tip: For your CSV file to be clearly displayed in Excel, you should first go to data tab after opening the application and pick the `from CSV` option. Excel will allow you to browse your computer for the appropriate CSV file and then display it in a clear and coherent form. 
+_Tip: For your CSV file to be clearly displayed in Excel, you should first go to data tab after opening the application and pick the `from CSV` option. Excel will allow you to browse your computer for the appropriate CSV file and then display it in a clear and coherent form. _
 
 
