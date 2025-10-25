@@ -30,7 +30,7 @@ When a new user is among the project users, you need to check their permissions 
 Finally, it is important to remember to save the permission change. The permissions can be viewed by checking the colour of the icon next to the username.
 Black icon means the permission is granted, while the white one means it is not. 
 
-<img width="1000" height="300" alt="image7" src="https://github.com/user-attachments/assets/a08574e1-8900-4b28-85e9-7cd12ff2d082" />
+<img width="1000" height="150" alt="image7" src="https://github.com/user-attachments/assets/a08574e1-8900-4b28-85e9-7cd12ff2d082" />
 
 To remove a user from a project, click the minus icon, select the user you want to remove, and click the `Remove User` button.
 
