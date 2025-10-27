@@ -1,5 +1,5 @@
 
-## How to load already existing projects
+## How to load already existing projects in the server version
 
 To open an already existing project you need to select the project from the foldable list in the `Load` tab.
 
