@@ -8,6 +8,7 @@ We recommend the copy & paste method as it bypasses the [character encoding](htt
 When creating a new document by copy & paste, click on the circular plus icon `+` on the right side of the screen. 
 
 <img width="1047" height="450" alt="image3" src="https://github.com/user-attachments/assets/849204ed-1005-4a95-a1de-c43024a2242b" />
+
 Type your document name and its brief description if you’d like. Open the document you want to add, copy the contents and then paste it  into the box `Document content` at the bottom of the dialog window. To check that all the text has been copied correctly, enlarge the box and scroll to the end. If everything is okay, press the `Create Document` button.
 
 <img width="1047" height="550" alt="image5" src="https://github.com/user-attachments/assets/edae415b-3ae1-46ff-b852-dddab2328aeb" />
