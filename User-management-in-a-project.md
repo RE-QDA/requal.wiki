@@ -11,8 +11,12 @@ The icons below `Data`, `Attribute`, `Codebook`, `Annotate`, `Analyze`, `Report`
 <img width="37" height="26" alt="image3" src="https://github.com/user-attachments/assets/e9c6515e-e5c8-4e71-b54b-0de873b5c9a2" /> 
 This icon means the user can modify others’ contributions. 
 
+***
+
 <img width="36" height="26" alt="image2" src="https://github.com/user-attachments/assets/783d3303-8602-44a0-89a2-11db71dc89f8" /> 
 This icon means the user can modify their contributions. 
+
+***
 
 <img width="38" height="25" alt="image6" src="https://github.com/user-attachments/assets/2ca95540-899a-4bf0-bea5-7522f01e0878" /> 
 This icon means the user can view others’ contributions. 
