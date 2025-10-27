@@ -3,10 +3,14 @@ On the `Report` page you will find several modules to increase researcher reflex
 ## Summary
 The first tab `Summary` provides an overview of the number of segments tagged by each code in each document. If we want to know how often and where a particular coder used the codes, we only select her in the `Select users` menu. Similarly, we can limit the selection to only certain codes or documents if there are many of them and the overall table is too large.
 
-![image](https://github.com/RE-QDA/requal/assets/54745940/aa384d03-72ed-440c-8d8d-c33e869d23aa.png)
+<img width="800" height="800" alt="image3" src="https://github.com/user-attachments/assets/bfa44119-45bc-4e07-8019-693cba514066" />
 
 ## Agreement
-The `Agreement` tab offers the possibility to make the agreement between codes, coders and their attributes visible. When we expand the `Select metrics` menu, we see two sets of controls to choose from. The first one shows the agreement calculated based on the number of overlapping letters (characters), the second one shows the agreement based on the overlap of the marked segments regardless of the number of characters (segment). The calculation is done using [Jaccard's similarity coefficient](https://en.wikipedia.org/wiki/Jaccard_index), which is calculated as the ratio of the number of identically coded characters to the number of all coded characters without the overlaps.
+The `Agreement` tab offers the possibility to make the agreement between codes, coders and their attributes visible. When we expand the `Select metrics` menu, we see two sets of controls to choose from. The first one shows the agreement calculated based on the number of overlapping letters (characters), the second one shows the agreement based on the overlap of the marked segments regardless of the number of characters (segment).
+
+![image8](https://github.com/user-attachments/assets/9812ccf3-c6d0-4bcc-a040-e7ce1b25fac8)
+
+The calculation is done using [Jaccard's similarity coefficient](https://en.wikipedia.org/wiki/Jaccard_index), which is calculated as the ratio of the number of identically coded characters to the number of all coded characters without the overlaps.
 
 We can illustrate the difference between agreement in characters and agreement in segments by an example:
 
@@ -37,9 +41,9 @@ Displays a heatmap that compares pairs of coders based on their character agreem
 Displays a heatmap for each code separately, comparing pairs of coders based on their agreement in characters across all documents. The lighter the color, the higher the agreement. This table allows you to see if the coder pair matching is similar across all codes, or if and how the matching differs for different codes.
 
 ### Overlap by user attribute and code [character] 
-Displays a heatmap for the selected user (encoder) attribute that compares each group of coders based on their agreement in characters for each code in all documents. The lighter the color, the higher the agreement. This table may reveal codes that are sensitive to any of the coders' attributes. For example, in the diagram we see that for code 2, there are more matches between males and females than between males, which shows that the gender of the coders does not play a role in this code. 
+Displays a heatmap for the selected user (encoder) attribute that compares each group of coders based on their agreement in characters for each code in all documents. The lighter the color, the higher the agreement. This table may reveal codes that are sensitive to any of the coders' attributes. This table may reveal codes that are sensitive to any of the coders' attributes. For example, if we focus on the code **failure** in the diagrams below, we can see there are more matches between males and females (0.32) than between males (0 - no overlaps), however we can also notice that females tend to be more in accordance on the topic (0.6) suggesting gender is an important contributing factor for women.
 
-![image](https://github.com/RE-QDA/requal/assets/54745940/902e2fd9-b033-4d44-b6ba-18ab475bbcb0.png)
+<img width="1000" height="500" alt="image4" src="https://github.com/user-attachments/assets/dfc6b3cc-7a85-4804-bb3a-06f5bc7d8eca" />
 
 ### Segment matching
 The same set of indicators exists for agreement in segments. Their interpretation is the same, with the only difference that matching is not counted in identically coded characters, but in overlapping segments.
@@ -49,9 +53,12 @@ If we want to examine the coding agreement in more detail, we use the `Text over
 
 Clicking the `Browse` button will show us the coders overlaps for the given code and document. The lighter the color, the higher the agreement between the coders.
 
+<img width="700" height="700" alt="image1" src="https://github.com/user-attachments/assets/49d7b641-8e71-4b56-b44b-1b586bbe0a17" />
+
+
 When we hover the mouse over a highlighted segment, the names of the coders who coded it are displayed. This provides a good basis for a team discussion about coding. For example, about how long segments to code or how distinct instances of a phenomenon to code.
 
-![image](https://github.com/RE-QDA/requal/assets/54745940/45c1f4bb-d4d9-4984-940c-d5effd7b90a9.png)
+![image5](https://github.com/user-attachments/assets/149578b5-e568-4671-a4a7-1377c17d7a02)
 
-Tip! This module can also be used to allow users with permissions to view the report to see how individual coders coded, e.g. in a class project.
+_**Tip!: This module can also be used to allow users with permissions to view the report to see how individual coders coded, e.g. in a class project.**_
 
