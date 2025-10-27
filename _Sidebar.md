@@ -32,8 +32,8 @@
 * [For Linux](https://github.com/RE-QDA/requal/wiki/ReQual-for-Linux)
 * [For MacOS](https://github.com/RE-QDA/requal/wiki/ReQual-for-Mac-OS)
 ## Working with your project
-* [Create your project](https://github.com/RE-QDA/requal/wiki/Working-with-your-project)
-* [Open your project](https://github.com/RE-QDA/requal/wiki/How-to-open-your-project)
+* [Create your project]
+* [Open your project]
 * [User management in a project](https://github.com/RE-QDA/requal/wiki/User-management-in-a-project)
 * [User attributes](https://github.com/RE-QDA/requal/wiki/User-attributes)
 ## Working with your documents
@@ -47,8 +47,7 @@
 ## Analysis
 * [Viewing and exporting coded segments](https://github.com/RE-QDA/requal/wiki/Analysis)
 ## Reports
-* [Reproducibility enhancing modules](https://github.com/RE-QDA/requal/wiki/Reproducibility-enhancing-modules)
-* [Log](https://github.com/RE-QDA/requal/wiki/Log-Tab)
+* [Log]
 
 # **Requal WIKI (CZ)** 
 * [O Requalu](https://github.com/RE-QDA/requal/wiki/O-reQualu)
