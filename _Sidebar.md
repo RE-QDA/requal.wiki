@@ -33,7 +33,7 @@
 * [For MacOS](https://github.com/RE-QDA/requal/wiki/ReQual-for-Mac-OS)
 ## Working with your project
 * [Create your project](https://github.com/RE-QDA/requal/wiki/How-to-create-a-new-project-in-desktop-version)
-* [Open your project]
+* [Open your project](https://github.com/RE-QDA/requal/wiki/How-to-load-already-existing-projects-in-the-desktop-version)
 * [User management in a project](https://github.com/RE-QDA/requal/wiki/User-management-in-a-project)
 * [User attributes](https://github.com/RE-QDA/requal/wiki/User-attributes)
 ## Working with your documents
