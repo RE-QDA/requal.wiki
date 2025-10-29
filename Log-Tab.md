@@ -1,11 +1,10 @@
-In the navigation panel, you can find `Report`. There are five tabs on the `Report` screen:
+In the navigation panel, you can find `Report`. There are four tabs on the `Report` screen:
 * Summary
 * Agreement
-* Browse coded docs
 * User attributes
 * Logs
 
-The first two can be used in case multiple coders were involved in coding. The `Logs` tab contains details and information of all changes in your project. For instance, in the log of our project, the last change was the addition of a segment by user Martin. 
+The middle two can be used in case multiple coders were involved in coding. The `Logs` tab contains details and information of all changes in your project. For instance, in the log of our project, the last change was the addition of a segment by user Martin. 
 
 <img width="1000" height="600" alt="image7" src="https://github.com/user-attachments/assets/d751fb3d-a126-4ddb-bbd6-c858d8e0c396" />
 
