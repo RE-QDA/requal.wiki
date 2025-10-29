@@ -47,7 +47,7 @@
 ## Analysis
 * [Viewing and exporting coded segments](https://github.com/RE-QDA/requal/wiki/Analysis)
 ## Reports
-* [Log]
+* [Log and Summary for the desktop version](https://github.com/RE-QDA/requal/wiki/Log-and-Summary-for-desktop-version)
 
 # **Requal WIKI (CZ)** 
 * [O Requalu](https://github.com/RE-QDA/requal/wiki/O-reQualu)
