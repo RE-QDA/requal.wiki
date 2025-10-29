@@ -1,4 +1,4 @@
-On the Report page you will find several modules to increase researcher reflexivity and coding transparency. These modules only work in the web version of reQual, as it allows coding by multiple coders and comparison between them.\
+On the Report page you will find several modules to increase researcher reflexivity and coding transparency. These modules only work in the web version of reQual, as it allows coding by multiple coders and comparison between them.
 
 ## Summary
 The first tab Summary provides an overview of the number of segments tagged by each code in 
