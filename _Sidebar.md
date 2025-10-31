@@ -1,4 +1,4 @@
-# **reQual WIKI (EN) for server version** 
+# **Requal WIKI (EN) for server version** 
 * [About Requal](https://github.com/RE-QDA/requal/wiki)
 * [Youtube tutorials](https://www.youtube.com/playlist?list=PLnPxF9V0hJaKMJ2iGrpt64M0PjZlqMuKl)
 ## How to install web version
