@@ -12,18 +12,17 @@ When the code is created you will see it on the main screen in your `Codebook`. 
 
 <img  alt="image10" src="https://github.com/user-attachments/assets/55b31a3d-6eef-47f2-a8c5-fd5da188d3de" />
 
-Lastly you can export or import your codebook by using the export and import buttons on the left. The export button will make it possible for you to download your codebook in the CSV format. The only thing you need to do is click on the export icon and then choose  export CSV. 
-
+Lastly, you can export or import your codebook using the Export and Import buttons on the left. Clicking on the export button will allow you to download your codebook in CSV format. Simply click on the export icon and then select 'Export CSV'. 
 
 <img  alt="image5" src="https://github.com/user-attachments/assets/e78de181-32f4-4e2c-9eea-660c61817333" />
 
-NOTE: When you want to open your freshly downloaded codebook in Excel remember to first go to the data tab and then pick the “From CSV” option. This will display the data in a clear and coherent way.
+Note: When opening your freshly downloaded codebook in MS Excel, first go to the Data tab and select the 'From CSV' option. This will display the data in a readable format.
 
 <img  alt="image3" src="https://github.com/user-attachments/assets/f4a36a85-2878-4a20-8a3a-8ed2f5a31e9a" />
 
 To import a codebook, you will need to first click on the import icon and then select a CSV file saved on your computer, as well as choose the appropriate separator. 
  
-<img  alt="image6" src="https://github.com/user-attachments/assets/3351d13b-04ea-4c70-a9fd-786594cb3f16" />
+<img  alt="image6" src="https://github.com/user-attachments/assets/6a2dc7b7-58f3-416f-bedb-f956bad04da6" />
 
 # Editing codes
 
@@ -48,7 +47,7 @@ In the drop down menu you can also choose whether you want to display your codes
 
 You can change the marking style (highlights, underline, or no marking) by clicking on the highlighter icon next to the table icon.
 
-<img width="1000" height="500" alt="image16" src="https://github.com/user-attachments/assets/452880d2-d5ee-416c-b681-b30bf714cd11" />
+<img alt="image16" src="https://github.com/user-attachments/assets/452880d2-d5ee-416c-b681-b30bf714cd11" />
 
 
 ## Merging codes
