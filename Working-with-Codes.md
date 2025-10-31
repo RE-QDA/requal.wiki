@@ -18,11 +18,11 @@ Lastly, you can export or import your codebook using the Export and Import butto
 
 Note: When opening your freshly downloaded codebook in MS Excel, first go to the Data tab and select the 'From CSV' option. This will display the data in a readable format.
 
-<img  alt="image3" src="https://github.com/user-attachments/assets/f4a36a85-2878-4a20-8a3a-8ed2f5a31e9a" />
+<img  alt="image3" src="https://github.com/user-attachments/assets/6a2dc7b7-58f3-416f-bedb-f956bad04da6" />
 
 To import a codebook, you will need to first click on the import icon and then select a CSV file saved on your computer, as well as choose the appropriate separator. 
  
-<img  alt="image6" src="https://github.com/user-attachments/assets/6a2dc7b7-58f3-416f-bedb-f956bad04da6" />
+<img  alt="image6" src="https://github.com/user-attachments/assets/3351d13b-04ea-4c70-a9fd-786594cb3f16" />
 
 # Editing codes
 
