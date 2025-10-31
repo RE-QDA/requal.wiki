@@ -1,12 +1,6 @@
 ## How to create a new project 
 
-When starting a new Requal session you land on the `Project` screen. 
-
-
-<img width="1049" height="373" alt="image2" src="https://github.com/user-attachments/assets/0c6fa1d9-7d71-455f-86ea-00cd326b4862" />
-
-
-On the right side of the screen, a dialogue window with two tabs - `Load` and `Create` - pops up. If the box doesn’t appear automatically, you can open it anytime by clicking on the three dots `⋮`  in the right upper corner of the screen.
+When starting a new Requal session you land on the `Project` screen. On the right side of the screen, a dialogue window with two tabs - `Load` and `Create` - pops up. If the box doesn’t appear automatically, you can open it anytime by clicking on the three dots `⋮`  in the right upper corner of the screen.
 
 
 To set up a new project select the `Create` tab. 
