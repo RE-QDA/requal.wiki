@@ -4,7 +4,7 @@ On the `Data` screen, `User attributes` tab, we can define specific user attribu
 In a project, we can specify any attributes and their values according to the project needs. For example, we may specify gender in a project where we expect gender to be relevant to coding, other times we may be interested in the coders' experience with migration or drugs if the data is from that area. The attribute should be named concisely and understandably. In the second field we enter the values that the attribute can take. Keep in mind that some users will not want to fill in a particular attribute or it will not match the offer and therefore there should be a value of "other" or "not provided".
 In the pie charts, we can see the distribution of attributes in the project's user file.
 
-<img width="800" height="500" alt="image1" src="https://github.com/user-attachments/assets/9038ddea-ade8-41ae-8502-7b67a309b2e4" />
+<img width="800" height="500" alt="image1" src="https://github.com/user-attachments/assets/f32d13eb-fca8-4717-94e2-0f7161bb571d" />
 
 Each user fills in the attributes in their profile. This is opened by clicking on the icon next to their name on the top right. Below the list of permissions is the `Edit` button, which when clicked will bring up a window with the option to enter attributes.
 
@@ -14,7 +14,7 @@ Each user fills in the attributes in their profile. This is opened by clicking o
 
 Moreover, you can add user attributes by clicking on the `+` icon in the upper left corner. In the attribute values rubric don’t forget to separate your values with a comma! You can add the given attribute by clicking on the `Add user attribute` button. 
 
-<img width="800" height="300" alt="image3" src="https://github.com/user-attachments/assets/3833a4a5-127b-4a52-ba80-a8fca1a9c858" />
+<img width="800" height="300" alt="image3" src="https://github.com/user-attachments/assets/38fadd7c-db01-49cb-873a-405e1d522a74" />
 
 # Deleting attributes
 
