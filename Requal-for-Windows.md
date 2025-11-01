@@ -9,20 +9,23 @@ Requal can be installed in two ways - via the R console or RStudio. For inexperi
 
 ![image7](https://user-images.githubusercontent.com/101122661/198823997-4768df7b-883a-438d-bb43-1208b3a16859.png)
 
-During installation you can agree with all default options or customise the installation according to your needs. 
+You can either agree to all the default options or customise the installation according to your needs. 
 
-**Step two.** Install RStudio. Go to [www.rstudio.com](http://www.rstudio.com/) and download a free desktop version.
+During the installation process, you may be prompted to install Rtools. This is not a problem. Follow the instructions at [https://cran.r-project.org/bin/windows/Rtools](https://cran.r-project.org/bin/windows/Rtools).
+
+**Step two.** Install RStudio. Go to [download page](https://posit.co/download/rstudio-desktop/) and download a free desktop version.
 
 ![image8](https://user-images.githubusercontent.com/101122661/198823998-95077cd7-4b47-40d4-8b22-b7b17dcf88fa.png)
 
 Once downloaded, install Rstudio and launch it.
 
 **Step three.** Install Requal. Go to _https://github.com/RE-QDA/requal/releases_
-Click on the newest release (1.1.2) and then scroll down at the bottom of the table, and download the compressed package, e.g. requal_1.1.2.9002.tar.gz
+Click on the newest release (1.1.3) and then scroll down at the bottom of the table, and download the compressed package, e.g. 
+requal_1.1.3.9001.tar.gz 
 
 ![image1](https://user-images.githubusercontent.com/101122661/198823966-ffe35417-2b91-44e8-8781-0142367a620c.png)
 
-In the RStudio console, install the remotes package by running `install.packages("remotes") `command.
+In the RStudio console, install the remotes package by running `install.packages("remotes")` command.
 Next, install the Requal package by running `remotes::install_local(file.choose())` and selecting the downloaded release file on your hard-drive.
 
 ![image6](https://user-images.githubusercontent.com/101122661/198823995-e1e14baa-3192-4b4e-9857-7cea21cf5f53.png)
@@ -42,13 +45,14 @@ The installation may take a few minutes as it is necessary to download and insta
 
 ![image7](https://user-images.githubusercontent.com/101122661/198823997-4768df7b-883a-438d-bb43-1208b3a16859.png)
 
-During installation you can agree with all default options or customise the installation according to your needs. When completed, launch R from the Windows menu. You will see the R console.
+During the installation process, you may be prompted to install Rtools. This is not a problem. Follow the instructions at [https://cran.r-project.org/bin/windows/Rtools](https://cran.r-project.org/bin/windows/Rtools). 
+When completed, launch R from the Windows menu. You will see the R console.
 
 ![image9](https://user-images.githubusercontent.com/101122661/198823999-a357ee0b-81a8-4a59-9126-1933e9acfd84.png)
 
 **Step two.** Install Requal. Go to _https://github.com/RE-QDA/requal/releases_
-
-Click on the newest release (1.1.2) and then scroll down at the bottom of the table, and download the compressed package, e.g. requal_1.1.2.9002.tar.gz
+Click on the newest release (1.1.3) and then scroll down at the bottom of the table, and download the compressed package, e.g. 
+requal_1.1.3.9001.tar.gz 
 
 ![image1](https://user-images.githubusercontent.com/101122661/198823966-ffe35417-2b91-44e8-8781-0142367a620c.png)
 
@@ -68,7 +72,7 @@ The installation may take a few minutes as it is necessary to download and insta
 ![image5](https://user-images.githubusercontent.com/101122661/198823993-79978f5b-7269-4a50-a3d3-846c9df2f3d8.png)
 
 ## Troubleshooting
-If the installation via `remotes` does not work, install a development version via `devtools` and than reinstal Requal with `install.packages(file.choose())`.
+If the installation via `remotes` does not work, install a development version via `devtools` and than reinstall Requal with `install.packages(file.choose())`.
 
 To install rtools:
 Follow the instructions on https://cran.r-project.org/bin/windows/Rtools/
