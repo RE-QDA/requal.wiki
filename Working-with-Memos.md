@@ -24,7 +24,7 @@ A display window will pop up. Write your memo in the box and highlight the text 
 
 The marked segment will become italicised and a sticky note icon will appear next to it. Hover over the sticky note icon to display your memo. Clicking on the icon will display the memo's content in the memo box on the right. You can edit or delete the memo by clicking the delete button.
 
-<img width="1000" height="400" alt="image11" src="https://github.com/user-attachments/assets/76dc01af-5378-4ca5-b2dc-8d7a8e56873c" />
+<img alt="image11" src="https://github.com/user-attachments/assets/76dc01af-5378-4ca5-b2dc-8d7a8e56873c" />
 
 # Managing memos in the memos tab
 
